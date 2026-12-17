@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QUESTORA — Play Smart. Race Further.</title>
+<meta name="description" content="QUESTORA: platform game edukasi pixel-art untuk latihan Matematika dan Bahasa Indonesia kelas 6 SD.">
+<link rel="icon" href="assets/brand/favicon.png">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="preload" href="assets/fonts/PressStart2P-Regular.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="assets/fonts/PixelifySans.ttf" as="font" type="font/ttf" crossorigin>
+</head>
+<body>
+<header class="topbar"><div class="topbar-in">
+  <a class="brand" href="#/" aria-label="QUESTORA beranda"><img src="assets/brand/logo_small.png" alt="QUESTORA"></a>
+  <button class="px-btn small ghost nav-toggle" id="navToggle" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav class="nav" id="nav" aria-label="Navigasi utama">
+    <a href="#/" data-r="">Beranda</a><a href="#/world" data-r="world">Dunia</a><a href="#/play" data-r="play">Main</a><a href="#/join" data-r="join">Gabung Room</a><a href="#/profile" data-r="profile">Profil</a><a href="#/teacher" data-r="teacher">Guru</a><a href="#/about" data-r="about">Tentang</a>
+  </nav>
+  <div class="top-stats" id="topStats"></div>
+</div></header>
+<main id="app" tabindex="-1"></main>
+<footer class="footer"><div class="footer-in" id="footer"></div></footer>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+export const MODES = [
+  { id: 'race', no: '01', name: 'Racing Battle', tagline: 'Jawab cepat, gas pol!', thumb: 'bg/race_sky', art: 'kart_blue_0', color: 'blue',
+    desc: 'Balapan 2D melawan robot pembalap. Jawaban benar memberi dorongan kecepatan, combo membuka TURBO.',
+    how: ['Jawab soal di bawah lintasan sebelum waktu habis.', 'Benar = dorongan kecepatan. Combo 3 berturut-turut mengisi TURBO.', 'Salah = combo putus dan mobilmu tersendat sebentar.', 'Capai garis finis lebih dulu untuk menang.'], opponent: 'Robot' },
+  { id: 'quiz', no: '02', name: 'Quiz Battle', tagline: 'Duel otak lima ronde', thumb: 'bg/bg_stage', art: 'avatar_raka', color: 'purple',
+    desc: 'Duel gantian dengan teman (satu layar) atau robot. Jawaban benar dan cepat melukai lawan.',
+    how: ['Pemain bergantian menjawab soalnya masing-masing.', 'Benar = serangan. Makin cepat, makin besar damage.', 'Salah = tidak ada serangan.', 'Setelah 5 ronde, HP tersisa terbanyak menang.'], opponent: 'Teman / Robot' },
+  { id: 'puzzle', no: '03', name: 'Puzzle Challenge', tagline: 'Soal membuka langkah', thumb: 'bg/bg_ruins', art: 'icon_puzzle', color: 'green',
+    desc: 'Geser kepingan gambar 3×3. Setiap soal yang benar memberi langkah geser. Selesaikan tiga gambar.',
+    how: ['Klik kepingan di samping kotak kosong untuk menggesernya.', 'Kehabisan langkah? Jawab soal untuk mendapat 4 langkah.', 'Jawaban salah mengurangi 1 nyawa (3 nyawa).', 'Susun gambar sampai utuh, makin sedikit langkah makin tinggi skor.'], opponent: '' },
+  { id: 'treasure', no: '04', name: 'Treasure Hunt', tagline: 'Cari kunci, buka peti', thumb: 'bg/bg_jungle', art: 'chest_closed', color: 'orange',
+    desc: 'Jelajahi hutan 2D. Batu penjaga membuka jalan jika kamu menjawab soal. Kumpulkan 3 kunci untuk peti harta.',
+    how: ['Gerakkan karakter dengan tombol panah / WASD atau D-pad.', 'Tabrak batu penjaga untuk menjawab soal pembuka jalan.', 'Ambil 3 kunci dan koin, lalu menuju peti harta.', 'Tantangan akhir (2 soal) membuka peti. Nyawa 3.'], opponent: '' },
+  { id: 'survival', no: '05', name: 'Survival Battle', tagline: 'Jadilah yang terakhir', thumb: 'bg/bg_arena', art: 'mon_golem_0', color: 'red',
+    desc: 'Arena 6 petarung (kamu + 5 bot). Soal salah mengurangi nyawa. Yang terakhir bertahan menang.',
+    how: ['Tiap ronde ada satu soal untuk semua petarung.', 'Salah atau kehabisan waktu = kehilangan 1 nyawa.', 'Nyawa habis = tersingkir (kamu bisa menonton sampai akhir).', 'Pemain terakhir yang bertahan menang.'], opponent: 'Bot' },
+  { id: 'defense', no: '06', name: 'Tower Defense', tagline: 'Soal jadi energi', thumb: 'bg/bg_field', art: 'tower_cannon', color: 'yellow',
+    desc: 'Pertahankan markas dari gelombang monster. Jawaban benar menghasilkan energi untuk membangun menara.',
+    how: ['Jawab soal untuk mendapat energi (soal sulit = energi besar).', 'Pilih menara lalu klik petak kosong di samping jalur.', 'Hentikan monster sebelum mencapai markas (10 nyawa).', 'Bertahan sampai gelombang ke-6 untuk menang.'], opponent: '' },
+];
+export const MODE = Object.fromEntries(MODES.map(m => [m.id, m]));
+export const WORKSHOP = {
+  title: 'Pendampingan Pembelajaran TKA Berbasis Gim Edukasi untuk Meningkatkan Pemahaman Siswa Kelas VI SD Negeri 3 Susukan',
+  school: 'SD Negeri 3 Susukan', place: 'Kecamatan Cipicung, Kabupaten Kuningan, Jawa Barat',
+  univ: 'Universitas Kuningan', faculty: 'Fakultas Ilmu Komputer', prodi: 'Program Studi Teknik Informatika',
+  course: 'Mata Kuliah Wajib Kurikulum Bahasa Indonesia — Tugas Kelompok 1 (TK-1)', lecturer: 'Dr. Ida Hamidah, M.Pd.',
+  team: [['Apriza Qodri Rodhiyalloh', '20250810102'], ['Muhammad Dzaky Putra Pamungkas', '20240810109'], ['Azril Yandi Nur\'hidayat', '20250810100'], ['Muhamad Reyhan', '20250810018'], ['Helmi Dhiaz Pratama', '20250810094']],
+  schedule: [['Minggu ke-11', 'Pembukaan, orientasi, pretest, pemaparan materi Matematika, serta demonstrasi dan praktik game edukasi Matematika.'], ['Minggu ke-12', 'Pemaparan materi Bahasa Indonesia dan IPAS; demonstrasi dan praktik game edukasi kedua bidang; posttest; pengisian angket/umpan balik; evaluasi; dan penyerahan media serta panduan kepada guru.']],
+  dates: '11 dan 18 Desember 2026', time: '09.00 – 11.00', room: 'Ruang Kelas VI A dan B', target: '52 siswa kelas VI',
+};

@@ -1,0 +1,2913 @@
+{
+ "questions": [
+  {
+   "id": "BAH-01",
+   "subject": "Bahasa Indonesia",
+   "number": 1,
+   "sourcePage": 2,
+   "stem": [
+    {
+     "t": "p",
+     "v": "Berdasarkan Teks 1, orang yang mengatur sepeda di tempat parkir adalah ...."
+    }
+   ],
+   "options": [
+    {
+     "k": "A",
+     "text": "Pak Darto"
+    },
+    {
+     "k": "B",
+     "text": "Pak Yusuf"
+    },
+    {
+     "k": "C",
+     "text": "kepala sekolah"
+    },
+    {
+     "k": "D",
+     "text": "siswa kelas enam"
+    }
+   ],
+   "statements": [],
+   "meta": "Pemahaman Tekstual · Pilihan ganda · Mengidentifikasi informasi tersurat",
+   "passageId": "T1",
+   "type": "single",
+   "snapshot": "assets/questions/BAH-01_source.jpg",
+   "source": {
+    "subject": "Bahasa Indonesia",
+    "number": 1,
+    "file": "soal-tka-bahasa-indonesia-sd-kelas-6-pdf-drillo.pdf",
+    "page": 2,
+    "type": "single",
+    "practiceNotOfficial": true
+   }
+  },
+  {
+   "id": "BAH-02",
+   "subject": "Bahasa Indonesia",
+   "number": 2,
+   "sourcePage": 3,
+   "stem": [
+    {
+     "t": "p",
+     "v": "Berdasarkan Teks 1, tentukan kebenaran pernyataan berikut."
+    },
+    {
+     "t": "p",
+     "v": "Tentukan Benar atau Salah untuk setiap pernyataan."
+    }
+   ],
+   "options": [],
+   "statements": [
+    {
+     "n": 1,
+     "text": "Siswa kelas satu dan dua bersepeda sendiri tanpa didampingi."
+    },
+    {
+     "n": 2,
+     "text": "Program Jumat Bersepeda dimulai bulan Agustus."
+    },
+    {
+     "n": 3,
+     "text": "Pemeriksaan sepeda gratis sudah dilaksanakan."
+    },
+    {
+     "n": 4,
+     "text": "Jumlah siswa yang bersepeda kini tiga kali lipat dibanding bulan pertama."
+    }
+   ],
+   "meta": "Pemahaman Tekstual · PG kompleks kategori · Mengidentifikasi informasi tersurat",
+   "passageId": "T1",
+   "labels": [
+    "Benar",
+    "Salah"
+   ],
+   "type": "matrix",
+   "snapshot": "assets/questions/BAH-02_source.jpg",
+   "source": {
+    "subject": "Bahasa Indonesia",
+    "number": 2,
+    "file": "soal-tka-bahasa-indonesia-sd-kelas-6-pdf-drillo.pdf",
+    "page": 3,
+    "type": "matrix",
+    "practiceNotOfficial": true
+   }
+  },
+  {
+   "id": "BAH-03",
+   "subject": "Bahasa Indonesia",
+   "number": 3,
+   "sourcePage": 3,
+   "stem": [
+    {
+     "t": "p",
+     "v": "Urutan kegiatan siswa pada hari Jumat yang sesuai dengan Teks 1 adalah ...."
+    }
+   ],
+   "options": [
+    {
+     "k": "A",
+     "text": "memakai helm, memarkir sepeda di samping lapangan, mengecek rem dan ban, bersepeda ke sekolah"
+    },
+    {
+     "k": "B",
+     "text": "mengecek rem dan ban, memakai helm, bersepeda ke sekolah, memarkir sepeda di samping lapangan"
+    },
+    {
+     "k": "C",
+     "text": "bersepeda ke sekolah, mengecek rem dan ban, memakai helm, memarkir sepeda di samping lapangan"
+    },
+    {
+     "k": "D",
+     "text": "mengecek rem dan ban, bersepeda ke sekolah, memakai helm, memarkir sepeda di samping lapangan"
+    }
+   ],
+   "statements": [],
+   "meta": "Pemahaman Tekstual · Pilihan ganda · Menyusun kembali informasi dalam bentuk bagan",
+   "passageId": "T1",
+   "type": "single",
+   "snapshot": "assets/questions/BAH-03_source.jpg",
+   "source": {
+    "subject": "Bahasa Indonesia",
+    "number": 3,
+    "file": "soal-tka-bahasa-indonesia-sd-kelas-6-pdf-drillo.pdf",
+    "page": 3,
+    "type": "single",
+    "practiceNotOfficial": true
+   }
+  },
+  {
+   "id": "BAH-04",
+   "subject": "Bahasa Indonesia",
+   "number": 4,
+   "sourcePage": 3,
+   "stem": [
+    {
+     "t": "p",
+     "v": "Mengapa jalan di depan SD Cahaya Nusantara kini tidak macet lagi?"
+    }
+   ],
+   "options": [
+    {
+     "k": "A",
+     "text": "Jalan di depan sekolah sudah diperlebar."
+    },
+    {
+     "k": "B",
+     "text": "Sekolah meliburkan siswa setiap hari Jumat."
+    },
+    {
+     "k": "C",
+     "text": "Kendaraan orang tua yang mengantar anak menjadi lebih sedikit."
+    },
+    {
+     "k": "D",
+     "text": "Semua orang tua dilarang datang ke sekolah."
+    }
+   ],
+   "statements": [],
+   "meta": "Pemahaman Inferensial · Pilihan ganda · Menyimpulkan informasi tersirat",
+   "passageId": "T1",
+   "type": "single",
+   "snapshot": "assets/questions/BAH-04_source.jpg",
+   "source": {
+    "subject": "Bahasa Indonesia",
+    "number": 4,
+    "file": "soal-tka-bahasa-indonesia-sd-kelas-6-pdf-drillo.pdf",
+    "page": 3,
+    "type": "single",
+    "practiceNotOfficial": true
+   }
+  },
+  {
+   "id": "BAH-05",
+   "subject": "Bahasa Indonesia",
+   "number": 5,
+   "sourcePage": 4,
+   "stem": [
+    {
+     "t": "p",
+     "v": "Penyebab kue pertama gosong menurut Teks 2 adalah ...."
+    }
+   ],
+   "options": [
+    {
+     "k": "A",
+     "text": "Ibu salah memilih bahan kue."
+    },
+    {
+     "k": "B",
+     "text": "Oven di rumah Tia rusak."
+    },
+    {
+     "k": "C",
+     "text": "Pisang yang dipakai sudah busuk."
+    },
+    {
+     "k": "D",
+     "text": "Tia asyik menonton kartun sehingga lupa mengecek oven."
+    }
+   ],
+   "statements": [],
+   "meta": "Pemahaman Tekstual · Pilihan ganda · Mengidentifikasi informasi tersurat",
+   "passageId": "T2",
+   "type": "single",
+   "snapshot": "assets/questions/BAH-05_source.jpg",
+   "source": {
+    "subject": "Bahasa Indonesia",
+    "number": 5,
+    "file": "soal-tka-bahasa-indonesia-sd-kelas-6-pdf-drillo.pdf",
+    "page": 4,
+    "type": "single",
+    "practiceNotOfficial": true
+   }
+  },
+  {
+   "id": "BAH-06",
+   "subject": "Bahasa Indonesia",
+   "number": 6,
+   "sourcePage": 4,
+   "stem": [
+    {
+     "t": "p",
+     "v": "Sifat tokoh Aku (Tia) yang tergambar dalam Teks 2 adalah ...."
+    },
+    {
+     "t": "p",
+     "v": "Pilih semua jawaban yang benar. Jawaban benar bisa lebih dari satu."
+    }
+   ],
+   "options": [
+    {
+     "k": "A",
+     "text": "pemalas"
+    },
+    {
+     "k": "B",
+     "text": "pantang menyerah"
+    },
+    {
+     "k": "C",
+     "text": "sombong"
+    },
+    {
+     "k": "D",
+     "text": "jujur mengakui kesalahan"
+    }
+   ],
+   "statements": [],
+   "meta": "Pemahaman Inferensial · PG kompleks MCMA · Menyimpulkan tokoh dan nilai dalam teks",
+   "passageId": "T2",
+   "type": "multi",
+   "snapshot": "assets/questions/BAH-06_source.jpg",
+   "source": {
+    "subject": "Bahasa Indonesia",
+    "number": 6,
+    "file": "soal-tka-bahasa-indonesia-sd-kelas-6-pdf-drillo.pdf",
+    "page": 4,
+    "type": "multi",
+    "practiceNotOfficial": true
+   }
+  },
+  {
+   "id": "BAH-07",
+   "subject": "Bahasa Indonesia",
+   "number": 7,
+   "sourcePage": 4,
+   "stem": [
+    {
+     "t": "p",
+     "v": "Perasaan Tia ketika Bu Rani berkata \"Kuenya enak sekali\" adalah ...."
+    }
+   ],
+   "options": [
+    {
+     "k": "A",
+     "text": "malu dan kecewa"
+    },
+    {
+     "k": "B",
+     "text": "senang dan bangga"
+    },
+    {
+     "k": "C",
+     "text": "marah dan kesal"
+    },
+    {
+     "k": "D",
+     "text": "takut dan cemas"
+    }
+   ],
+   "statements": [],
+   "meta": "Evaluasi dan Apresiasi · Pilihan ganda · Menyimpulkan respons emosional terhadap unsur teks fiksi",
+   "passageId": "T2",
+   "type": "single",
+   "snapshot": "assets/questions/BAH-07_source.jpg",
+   "source": {
+    "subject": "Bahasa Indonesia",
+    "number": 7,
+    "file": "soal-tka-bahasa-indonesia-sd-kelas-6-pdf-drillo.pdf",
+    "page": 4,
+    "type": "single",
+    "practiceNotOfficial": true
+   }
+  },
+  {
+   "id": "BAH-08",
+   "subject": "Bahasa Indonesia",
+   "number": 8,
+   "sourcePage": 5,
+   "stem": [
+    {
+     "t": "p",
+     "v": "Dalam Teks 3, kata kepompong berarti ...."
+    }
+   ],
+   "options": [
+    {
+     "k": "A",
+     "text": "bungkus berkulit keras tempat ulat berubah menjadi kupu-kupu"
+    },
+    {
+     "k": "B",
+     "text": "telur kupu-kupu yang diletakkan di balik daun"
+    },
+    {
+     "k": "C",
+     "text": "kulit ulat yang lepas saat berganti kulit"
+    },
+    {
+     "k": "D",
+     "text": "bunga tempat kupu-kupu mengisap madu"
+    }
+   ],
+   "statements": [],
+   "meta": "Pemahaman Tekstual · Pilihan ganda · Mengidentifikasi penggunaan kosakata khusus",
+   "passageId": "T3",
+   "type": "single",
+   "snapshot": "assets/questions/BAH-08_source.jpg",
+   "source": {
+    "subject": "Bahasa Indonesia",
+    "number": 8,
+    "file": "soal-tka-bahasa-indonesia-sd-kelas-6-pdf-drillo.pdf",
+    "page": 5,
+    "type": "single",
+    "practiceNotOfficial": true
+   }
+  },
+  {
+   "id": "BAH-09",
+   "subject": "Bahasa Indonesia",
+   "number": 9,
+   "sourcePage": 5,
+   "stem": [
+    {
+     "t": "p",
+     "v": "Bagan urutan metamorfosis kupu-kupu yang sesuai dengan Teks 3 adalah ...."
+    }
+   ],
+   "options": [
+    {
+     "k": "A",
+     "text": "ulat, telur, kepompong, kupu-kupu"
+    },
+    {
+     "k": "B",
+     "text": "telur, kepompong, ulat, kupu-kupu"
+    },
+    {
+     "k": "C",
+     "text": "kepompong, telur, ulat, kupu-kupu"
+    },
+    {
+     "k": "D",
+     "text": "telur, ulat, kepompong, kupu-kupu"
+    }
+   ],
+   "statements": [],
+   "meta": "Pemahaman Tekstual · Pilihan ganda · Menyusun kembali informasi dalam bentuk bagan",
+   "passageId": "T3",
+   "type": "single",
+   "snapshot": "assets/questions/BAH-09_source.jpg",
+   "source": {
+    "subject": "Bahasa Indonesia",
+    "number": 9,
+    "file": "soal-tka-bahasa-indonesia-sd-kelas-6-pdf-drillo.pdf",
+    "page": 5,
+    "type": "single",
+    "practiceNotOfficial": true
+   }
+  },
+  {
+   "id": "BAH-10",
+   "subject": "Bahasa Indonesia",
+   "number": 10,
+   "sourcePage": 6,
+   "stem": [
+    {
+     "t": "p",
+     "v": "Berdasarkan Teks 3, tentukan apakah kesimpulan berikut benar atau salah."
+    },
+    {
+     "t": "p",
+     "v": "Tentukan Benar atau Salah untuk setiap pernyataan."
+    }
+   ],
+   "options": [],
+   "statements": [
+    {
+     "n": 1,
+     "text": "Kupu-kupu yang baru keluar dari kepompong belum bisa langsung terbang."
+    },
+    {
+     "n": 2,
+     "text": "Kupu-kupu tidak berguna bagi tumbuhan."
+    },
+    {
+     "n": 3,
+     "text": "Saat di dalam kepompong, tubuh ulat tidak mengalami perubahan apa pun."
+    },
+    {
+     "n": 4,
+     "text": "Ulat membutuhkan banyak makanan agar tubuhnya cepat besar."
+    }
+   ],
+   "meta": "Pemahaman Inferensial · PG kompleks kategori · Menyimpulkan informasi tersirat",
+   "passageId": "T3",
+   "labels": [
+    "Benar",
+    "Salah"
+   ],
+   "type": "matrix",
+   "snapshot": "assets/questions/BAH-10_source.jpg",
+   "source": {
+    "subject": "Bahasa Indonesia",
+    "number": 10,
+    "file": "soal-tka-bahasa-indonesia-sd-kelas-6-pdf-drillo.pdf",
+    "page": 6,
+    "type": "matrix",
+    "practiceNotOfficial": true
+   }
+  },
+  {
+   "id": "BAH-11",
+   "subject": "Bahasa Indonesia",
+   "number": 11,
+   "sourcePage": 6,
+   "stem": [
+    {
+     "t": "p",
+     "v": "Ungkapan langit menangis pada puisi \"Hujan Sore\" bermakna ...."
+    }
+   ],
+   "options": [
+    {
+     "k": "A",
+     "text": "langit menjadi gelap karena malam"
+    },
+    {
+     "k": "B",
+     "text": "petir menyambar dengan keras"
+    },
+    {
+     "k": "C",
+     "text": "hujan turun"
+    },
+    {
+     "k": "D",
+     "text": "awan berwarna merah"
+    }
+   ],
+   "statements": [],
+   "meta": "Pemahaman Inferensial · Pilihan ganda · Menjelaskan makna ungkapan dalam teks",
+   "passageId": "T4",
+   "type": "single",
+   "snapshot": "assets/questions/BAH-11_source.jpg",
+   "source": {
+    "subject": "Bahasa Indonesia",
+    "number": 11,
+    "file": "soal-tka-bahasa-indonesia-sd-kelas-6-pdf-drillo.pdf",
+    "page": 6,
+    "type": "single",
+    "practiceNotOfficial": true
+   }
+  },
+  {
+   "id": "BAH-12",
+   "subject": "Bahasa Indonesia",
+   "number": 12,
+   "sourcePage": 7,
+   "stem": [
+    {
+     "t": "p",
+     "v": "Larik puisi yang menggambarkan bunyi adalah ...."
+    },
+    {
+     "t": "p",
+     "v": "Pilih semua jawaban yang benar. Jawaban benar bisa lebih dari satu."
+    }
+   ],
+   "options": [
+    {
+     "k": "A",
+     "text": "Sawah hijau bersinar terang"
+    },
+    {
+     "k": "B",
+     "text": "Tik tik tik, lagunya berbunyi"
+    },
+    {
+     "k": "C",
+     "text": "Bau tanah basah menyapa"
+    },
+    {
+     "k": "D",
+     "text": "Kodok bernyanyi di parit yang bening"
+    }
+   ],
+   "statements": [],
+   "meta": "Pemahaman Tekstual · PG kompleks MCMA · Mengidentifikasi objek berdasarkan kosakata dalam teks fiksi",
+   "passageId": "T4",
+   "type": "multi",
+   "snapshot": "assets/questions/BAH-12_source.jpg",
+   "source": {
+    "subject": "Bahasa Indonesia",
+    "number": 12,
+    "file": "soal-tka-bahasa-indonesia-sd-kelas-6-pdf-drillo.pdf",
+    "page": 7,
+    "type": "multi",
+    "practiceNotOfficial": true
+   }
+  },
+  {
+   "id": "BAH-13",
+   "subject": "Bahasa Indonesia",
+   "number": 13,
+   "sourcePage": 7,
+   "stem": [
+    {
+     "t": "p",
+     "v": "Perasaan penyair saat hujan turun pada puisi \"Hujan Sore\" adalah ...."
+    }
+   ],
+   "options": [
+    {
+     "k": "A",
+     "text": "tenang dan bersyukur"
+    },
+    {
+     "k": "B",
+     "text": "sedih dan kesepian"
+    },
+    {
+     "k": "C",
+     "text": "takut dan khawatir"
+    },
+    {
+     "k": "D",
+     "text": "bosan dan kesal"
+    }
+   ],
+   "statements": [],
+   "meta": "Evaluasi dan Apresiasi · Pilihan ganda · Menyimpulkan respons emosional terhadap unsur teks fiksi",
+   "passageId": "T4",
+   "type": "single",
+   "snapshot": "assets/questions/BAH-13_source.jpg",
+   "source": {
+    "subject": "Bahasa Indonesia",
+    "number": 13,
+    "file": "soal-tka-bahasa-indonesia-sd-kelas-6-pdf-drillo.pdf",
+    "page": 7,
+    "type": "single",
+    "practiceNotOfficial": true
+   }
+  },
+  {
+   "id": "BAH-14",
+   "subject": "Bahasa Indonesia",
+   "number": 14,
+   "sourcePage": 8,
+   "stem": [
+    {
+     "t": "p",
+     "v": "Amanat yang paling sesuai dengan Teks 5 adalah ...."
+    }
+   ],
+   "options": [
+    {
+     "k": "A",
+     "text": "Jangan masuk ke gudang tanpa izin orang tua."
+    },
+    {
+     "k": "B",
+     "text": "Jangan menilai sesuatu sebelum benar-benar mengenalnya."
+    },
+    {
+     "k": "C",
+     "text": "Topi lama sebaiknya dibuang agar rumah rapi."
+    },
+    {
+     "k": "D",
+     "text": "Kucing tidak boleh dipelihara di rumah."
+    }
+   ],
+   "statements": [],
+   "meta": "Pemahaman Inferensial · Pilihan ganda · Menyimpulkan amanat dalam teks",
+   "passageId": "T5",
+   "type": "single",
+   "snapshot": "assets/questions/BAH-14_source.jpg",
+   "source": {
+    "subject": "Bahasa Indonesia",
+    "number": 14,
+    "file": "soal-tka-bahasa-indonesia-sd-kelas-6-pdf-drillo.pdf",
+    "page": 8,
+    "type": "single",
+    "practiceNotOfficial": true
+   }
+  },
+  {
+   "id": "BAH-15",
+   "subject": "Bahasa Indonesia",
+   "number": 15,
+   "sourcePage": 8,
+   "stem": [
+    {
+     "t": "p",
+     "v": "Berdasarkan Teks 5, tentukan kebenaran pernyataan berikut."
+    },
+    {
+     "t": "p",
+     "v": "Tentukan Benar atau Salah untuk setiap pernyataan."
+    }
+   ],
+   "options": [],
+   "statements": [
+    {
+     "n": 1,
+     "text": "Setelah peristiwa itu, Dimas membuang topi Kakek."
+    },
+    {
+     "n": 2,
+     "text": "Topi itu membuat Dimas mengerti bahasa hewan."
+    },
+    {
+     "n": 3,
+     "text": "Dimas menemukan topi jerami di gudang Kakek."
+    },
+    {
+     "n": 4,
+     "text": "Anak kucing ditemukan di kolong meja."
+    }
+   ],
+   "meta": "Pemahaman Tekstual · PG kompleks kategori · Mengidentifikasi informasi tersurat",
+   "passageId": "T5",
+   "labels": [
+    "Benar",
+    "Salah"
+   ],
+   "type": "matrix",
+   "snapshot": "assets/questions/BAH-15_source.jpg",
+   "source": {
+    "subject": "Bahasa Indonesia",
+    "number": 15,
+    "file": "soal-tka-bahasa-indonesia-sd-kelas-6-pdf-drillo.pdf",
+    "page": 8,
+    "type": "matrix",
+    "practiceNotOfficial": true
+   }
+  },
+  {
+   "id": "BAH-16",
+   "subject": "Bahasa Indonesia",
+   "number": 16,
+   "sourcePage": 8,
+   "stem": [
+    {
+     "t": "p",
+     "v": "Perubahan sikap tokoh Aku (Dimas) dalam Teks 5 adalah ...."
+    }
+   ],
+   "options": [
+    {
+     "k": "A",
+     "text": "dari sayang pada kucing menjadi takut pada kucing"
+    },
+    {
+     "k": "B",
+     "text": "dari rajin membersihkan gudang menjadi malas"
+    },
+    {
+     "k": "C",
+     "text": "dari suka memakai topi menjadi tidak suka topi"
+    },
+    {
+     "k": "D",
+     "text": "dari takut pada kucing menjadi sayang pada kucing"
+    }
+   ],
+   "statements": [],
+   "meta": "Pemahaman Inferensial · Pilihan ganda · Menyimpulkan perubahan sederhana pada karakter",
+   "passageId": "T5",
+   "type": "single",
+   "snapshot": "assets/questions/BAH-16_source.jpg",
+   "source": {
+    "subject": "Bahasa Indonesia",
+    "number": 16,
+    "file": "soal-tka-bahasa-indonesia-sd-kelas-6-pdf-drillo.pdf",
+    "page": 8,
+    "type": "single",
+    "practiceNotOfficial": true
+   }
+  },
+  {
+   "id": "BAH-17",
+   "subject": "Bahasa Indonesia",
+   "number": 17,
+   "sourcePage": 9,
+   "stem": [
+    {
+     "t": "p",
+     "v": "Kapan tim penilai lomba akan datang ke kelas?"
+    }
+   ],
+   "options": [
+    {
+     "k": "A",
+     "text": "Senin, saat upacara bendera"
+    },
+    {
+     "k": "B",
+     "text": "Setiap hari selama bulan Desember"
+    },
+    {
+     "k": "C",
+     "text": "Kamis, 18 Desember 2026, antara pukul 08.00 dan 11.00"
+    },
+    {
+     "k": "D",
+     "text": "Kamis, 18 Desember 2026, setelah pukul 11.00"
+    }
+   ],
+   "statements": [],
+   "meta": "Pemahaman Tekstual · Pilihan ganda · Mengidentifikasi informasi tersurat",
+   "passageId": "T6",
+   "type": "single",
+   "snapshot": "assets/questions/BAH-17_source.jpg",
+   "source": {
+    "subject": "Bahasa Indonesia",
+    "number": 17,
+    "file": "soal-tka-bahasa-indonesia-sd-kelas-6-pdf-drillo.pdf",
+    "page": 9,
+    "type": "single",
+    "practiceNotOfficial": true
+   }
+  },
+  {
+   "id": "BAH-18",
+   "subject": "Bahasa Indonesia",
+   "number": 18,
+   "sourcePage": 9,
+   "stem": [
+    {
+     "t": "p",
+     "v": "Kelas 5B menyiapkan diri untuk lomba. Rencana kelas 5B yang tidak sesuai dengan aturan pengumuman adalah ...."
+    }
+   ],
+   "options": [
+    {
+     "k": "A",
+     "text": "membuat pot bunga dari botol bekas"
+    },
+    {
+     "k": "B",
+     "text": "membeli bunga plastik mahal untuk menghias kelas"
+    },
+    {
+     "k": "C",
+     "text": "menempel jadwal piket di dinding kelas"
+    },
+    {
+     "k": "D",
+     "text": "menyediakan tempat sampah organik dan anorganik"
+    }
+   ],
+   "statements": [],
+   "meta": "Evaluasi dan Apresiasi · Pilihan ganda · Menilai kesesuaian antarinformasi dalam teks",
+   "passageId": "T6",
+   "type": "single",
+   "snapshot": "assets/questions/BAH-18_source.jpg",
+   "source": {
+    "subject": "Bahasa Indonesia",
+    "number": 18,
+    "file": "soal-tka-bahasa-indonesia-sd-kelas-6-pdf-drillo.pdf",
+    "page": 9,
+    "type": "single",
+    "practiceNotOfficial": true
+   }
+  },
+  {
+   "id": "BAH-19",
+   "subject": "Bahasa Indonesia",
+   "number": 19,
+   "sourcePage": 9,
+   "stem": [
+    {
+     "t": "p",
+     "v": "Hal yang dinilai dalam lomba menurut Teks 6 adalah ...."
+    },
+    {
+     "t": "p",
+     "v": "Pilih semua jawaban yang benar. Jawaban benar bisa lebih dari satu."
+    }
+   ],
+   "options": [
+    {
+     "k": "A",
+     "text": "jadwal piket yang ditempel"
+    },
+    {
+     "k": "B",
+     "text": "tanaman hias yang terawat"
+    },
+    {
+     "k": "C",
+     "text": "jumlah siswa di kelas"
+    },
+    {
+     "k": "D",
+     "text": "kebersihan lantai dan meja"
+    }
+   ],
+   "statements": [],
+   "meta": "Pemahaman Tekstual · PG kompleks MCMA · Mengidentifikasi informasi tersurat",
+   "passageId": "T6",
+   "type": "multi",
+   "snapshot": "assets/questions/BAH-19_source.jpg",
+   "source": {
+    "subject": "Bahasa Indonesia",
+    "number": 19,
+    "file": "soal-tka-bahasa-indonesia-sd-kelas-6-pdf-drillo.pdf",
+    "page": 9,
+    "type": "multi",
+    "practiceNotOfficial": true
+   }
+  },
+  {
+   "id": "BAH-20",
+   "subject": "Bahasa Indonesia",
+   "number": 20,
+   "sourcePage": 10,
+   "stem": [
+    {
+     "t": "p",
+     "v": "Ide pokok paragraf keempat Teks 7 adalah ...."
+    }
+   ],
+   "options": [
+    {
+     "k": "A",
+     "text": "akibat tubuh kekurangan air"
+    },
+    {
+     "k": "B",
+     "text": "cara membawa botol minum"
+    },
+    {
+     "k": "C",
+     "text": "jumlah air yang dibutuhkan anak"
+    },
+    {
+     "k": "D",
+     "text": "bahaya minuman manis bagi gigi"
+    }
+   ],
+   "statements": [],
+   "meta": "Pemahaman Inferensial · Pilihan ganda · Menyimpulkan ide pokok",
+   "passageId": "T7",
+   "type": "single",
+   "snapshot": "assets/questions/BAH-20_source.jpg",
+   "source": {
+    "subject": "Bahasa Indonesia",
+    "number": 20,
+    "file": "soal-tka-bahasa-indonesia-sd-kelas-6-pdf-drillo.pdf",
+    "page": 10,
+    "type": "single",
+    "practiceNotOfficial": true
+   }
+  },
+  {
+   "id": "BAH-21",
+   "subject": "Bahasa Indonesia",
+   "number": 21,
+   "sourcePage": 10,
+   "stem": [
+    {
+     "t": "p",
+     "v": "Tentukan apakah kalimat dari Teks 7 berikut termasuk fakta atau opini."
+    },
+    {
+     "t": "p",
+     "v": "Tentukan Fakta atau Opini untuk setiap pernyataan."
+    }
+   ],
+   "options": [],
+   "statements": [
+    {
+     "n": 1,
+     "text": "Menurut saya, botol minum yang lucu membuat anak lebih rajin minum."
+    },
+    {
+     "n": 2,
+     "text": "Air putih tidak mengandung gula."
+    },
+    {
+     "n": 3,
+     "text": "Air putih adalah minuman terbaik."
+    },
+    {
+     "n": 4,
+     "text": "Air keluar dari tubuh saat kita berkeringat."
+    }
+   ],
+   "meta": "Evaluasi dan Apresiasi · PG kompleks kategori · Menilai fakta atau opini dalam teks",
+   "passageId": "T7",
+   "labels": [
+    "Fakta",
+    "Opini"
+   ],
+   "type": "matrix",
+   "snapshot": "assets/questions/BAH-21_source.jpg",
+   "source": {
+    "subject": "Bahasa Indonesia",
+    "number": 21,
+    "file": "soal-tka-bahasa-indonesia-sd-kelas-6-pdf-drillo.pdf",
+    "page": 10,
+    "type": "matrix",
+    "practiceNotOfficial": true
+   }
+  },
+  {
+   "id": "BAH-22",
+   "subject": "Bahasa Indonesia",
+   "number": 22,
+   "sourcePage": 11,
+   "stem": [
+    {
+     "t": "p",
+     "v": "Sinta baru selesai bermain bola pada siang yang panas. Tindakan yang paling sesuai dengan isi Teks 7 adalah ...."
+    }
+   ],
+   "options": [
+    {
+     "k": "A",
+     "text": "langsung minum dua botol minuman manis sekaligus"
+    },
+    {
+     "k": "B",
+     "text": "menahan minum sampai pulang sekolah"
+    },
+    {
+     "k": "C",
+     "text": "minum air putih sedikit demi sedikit dari botol minumnya"
+    },
+    {
+     "k": "D",
+     "text": "minum hanya jika kepala sudah terasa pusing"
+    }
+   ],
+   "statements": [],
+   "meta": "Evaluasi dan Apresiasi · Pilihan ganda · Menilai relevansi isi teks dengan kehidupan sehari-hari",
+   "passageId": "T7",
+   "type": "single",
+   "snapshot": "assets/questions/BAH-22_source.jpg",
+   "source": {
+    "subject": "Bahasa Indonesia",
+    "number": 22,
+    "file": "soal-tka-bahasa-indonesia-sd-kelas-6-pdf-drillo.pdf",
+    "page": 11,
+    "type": "single",
+    "practiceNotOfficial": true
+   }
+  },
+  {
+   "id": "BAH-23",
+   "subject": "Bahasa Indonesia",
+   "number": 23,
+   "sourcePage": 11,
+   "stem": [
+    {
+     "t": "p",
+     "v": "Berdasarkan Teks 8, tentukan kebenaran pernyataan tentang perasaan tokoh Aku berikut."
+    },
+    {
+     "t": "p",
+     "v": "Tentukan Benar atau Salah untuk setiap pernyataan."
+    }
+   ],
+   "options": [],
+   "statements": [
+    {
+     "n": 1,
+     "text": "Pada pagi hari, tokoh Aku merasa gugup."
+    },
+    {
+     "n": 2,
+     "text": "Tokoh Aku merasa senang saat beberapa teman tertawa kecil di kelas."
+    },
+    {
+     "n": 3,
+     "text": "Sampai akhir cerita, tokoh Aku tetap takut pergi ke sekolah."
+    },
+    {
+     "n": 4,
+     "text": "Pada malam hari, tokoh Aku tidak sabar menunggu hari esok."
+    }
+   ],
+   "meta": "Pemahaman Inferensial · PG kompleks kategori · Menyimpulkan perubahan sederhana pada karakter",
+   "passageId": "T8",
+   "labels": [
+    "Benar",
+    "Salah"
+   ],
+   "type": "matrix",
+   "snapshot": "assets/questions/BAH-23_source.jpg",
+   "source": {
+    "subject": "Bahasa Indonesia",
+    "number": 23,
+    "file": "soal-tka-bahasa-indonesia-sd-kelas-6-pdf-drillo.pdf",
+    "page": 11,
+    "type": "matrix",
+    "practiceNotOfficial": true
+   }
+  },
+  {
+   "id": "BAH-24",
+   "subject": "Bahasa Indonesia",
+   "number": 24,
+   "sourcePage": 12,
+   "stem": [
+    {
+     "t": "p",
+     "v": "Sifat Bimo yang dapat disimpulkan dari Teks 8 adalah ...."
+    },
+    {
+     "t": "p",
+     "v": "Pilih semua jawaban yang benar. Jawaban benar bisa lebih dari satu."
+    }
+   ],
+   "options": [
+    {
+     "k": "A",
+     "text": "pemalu"
+    },
+    {
+     "k": "B",
+     "text": "suka menolong"
+    },
+    {
+     "k": "C",
+     "text": "ramah"
+    },
+    {
+     "k": "D",
+     "text": "suka mengejek"
+    }
+   ],
+   "statements": [],
+   "meta": "Pemahaman Inferensial · PG kompleks MCMA · Menyimpulkan tokoh dalam teks",
+   "passageId": "T8",
+   "type": "multi",
+   "snapshot": "assets/questions/BAH-24_source.jpg",
+   "source": {
+    "subject": "Bahasa Indonesia",
+    "number": 24,
+    "file": "soal-tka-bahasa-indonesia-sd-kelas-6-pdf-drillo.pdf",
+    "page": 12,
+    "type": "multi",
+    "practiceNotOfficial": true
+   }
+  },
+  {
+   "id": "BAH-25",
+   "subject": "Bahasa Indonesia",
+   "number": 25,
+   "sourcePage": 12,
+   "stem": [
+    {
+     "t": "p",
+     "v": "Ada siswa baru di kelasmu. Tentukan apakah tindakan berikut sesuai atau tidak sesuai dengan sikap Bimo dalam Teks 8."
+    },
+    {
+     "t": "p",
+     "v": "Tentukan Sesuai atau Tidak sesuai untuk setiap pernyataan."
+    }
+   ],
+   "options": [],
+   "statements": [
+    {
+     "n": 1,
+     "text": "Membiarkan siswa baru sendirian karena belum kenal."
+    },
+    {
+     "n": 2,
+     "text": "Menertawakan siswa baru yang gugup di depan kelas."
+    },
+    {
+     "n": 3,
+     "text": "Mengajak siswa baru duduk bersama saat istirahat."
+    },
+    {
+     "n": 4,
+     "text": "Mengenalkan siswa baru kepada teman-teman lain."
+    }
+   ],
+   "meta": "Evaluasi dan Apresiasi · PG kompleks kategori · Menilai relevansi peristiwa dengan kehidupan sehari-hari",
+   "passageId": "T8",
+   "labels": [
+    "Sesuai",
+    "Tidak sesuai"
+   ],
+   "type": "matrix",
+   "snapshot": "assets/questions/BAH-25_source.jpg",
+   "source": {
+    "subject": "Bahasa Indonesia",
+    "number": 25,
+    "file": "soal-tka-bahasa-indonesia-sd-kelas-6-pdf-drillo.pdf",
+    "page": 12,
+    "type": "matrix",
+    "practiceNotOfficial": true
+   }
+  },
+  {
+   "id": "MAT-01",
+   "subject": "Matematika",
+   "number": 1,
+   "sourcePage": 2,
+   "stem": [
+    {
+     "t": "p",
+     "v": "Potongan bangun datar berikut merupakan 1/6 dari suatu objek utuh. Seluruh potongan penyusun objek memiliki bentuk dan ukuran yang sama."
+    },
+    {
+     "t": "img",
+     "src": "assets/questions/MAT01_fig1.png",
+     "w": 184,
+     "h": 138
+    },
+    {
+     "t": "p",
+     "v": "Manakah gambar yang dapat menjadi objek utuh tersebut?"
+    },
+    {
+     "t": "p",
+     "v": "Tentukan Benar atau Salah untuk setiap pernyataan atau gambar!"
+    }
+   ],
+   "options": [],
+   "statements": [
+    {
+     "n": 1,
+     "text": "",
+     "imgs": [
+      "assets/questions/MAT01_st1_1.png"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "",
+     "imgs": [
+      "assets/questions/MAT01_st2_1.png"
+     ]
+    },
+    {
+     "n": 3,
+     "text": "",
+     "imgs": [
+      "assets/questions/MAT01_st3_1.png"
+     ]
+    }
+   ],
+   "meta": "",
+   "passageId": null,
+   "labels": [
+    "Benar",
+    "Salah"
+   ],
+   "type": "matrix",
+   "snapshot": "assets/questions/MAT-01_source.jpg",
+   "source": {
+    "subject": "Matematika",
+    "number": 1,
+    "file": "soal-tka-matematika-sd-kelas-6-pdf-drillo.pdf",
+    "page": 2,
+    "type": "matrix",
+    "practiceNotOfficial": true
+   }
+  },
+  {
+   "id": "MAT-02",
+   "subject": "Matematika",
+   "number": 2,
+   "sourcePage": 2,
+   "stem": [
+    {
+     "t": "p",
+     "v": "Dalam sebuah contoh data kapasitas pembangkit listrik, total daya adalah 40.000 megawatt. Proporsi daya masing- masing jenis pembangkit ditunjukkan pada gambar."
+    },
+    {
+     "t": "img",
+     "src": "assets/questions/MAT02_fig2.png",
+     "w": 178,
+     "h": 138
+    },
+    {
+     "t": "p",
+     "v": "Jenis pembangkit yang menghasilkan daya listrik terbesar adalah ...."
+    }
+   ],
+   "options": [
+    {
+     "k": "A",
+     "text": "PLTA"
+    },
+    {
+     "k": "B",
+     "text": "PLTG"
+    },
+    {
+     "k": "C",
+     "text": "PLTU"
+    },
+    {
+     "k": "D",
+     "text": "PLTGU"
+    }
+   ],
+   "statements": [],
+   "meta": "",
+   "passageId": null,
+   "type": "single",
+   "snapshot": "assets/questions/MAT-02_source.jpg",
+   "source": {
+    "subject": "Matematika",
+    "number": 2,
+    "file": "soal-tka-matematika-sd-kelas-6-pdf-drillo.pdf",
+    "page": 2,
+    "type": "single",
+    "practiceNotOfficial": true
+   }
+  },
+  {
+   "id": "MAT-03",
+   "subject": "Matematika",
+   "number": 3,
+   "sourcePage": 3,
+   "stem": [
+    {
+     "t": "p",
+     "v": "Pemerintah desa memberikan bantuan beras kepada keluarga kurang mampu. Beras dikemas menggunakan satu jenis karung dengan ukuran yang sama."
+    },
+    {
+     "t": "img",
+     "src": "assets/questions/MAT03_fig1.png",
+     "w": 195,
+     "h": 138
+    },
+    {
+     "t": "p",
+     "v": "Pada Januari 2024, tersedia 150 karung beras. Seluruh karung harus dibagikan tanpa sisa. Setiap keluarga menerima jumlah karung utuh yang sama dan dapat menerima lebih dari satu karung. Berapa banyak keluarga yang mungkin menerima bantuan?"
+    },
+    {
+     "t": "p",
+     "v": "Pilih semua jawaban yang benar. Jawaban benar dapat lebih dari satu."
+    }
+   ],
+   "options": [
+    {
+     "k": "A",
+     "text": "30"
+    },
+    {
+     "k": "B",
+     "text": "25"
+    },
+    {
+     "k": "C",
+     "text": "20"
+    }
+   ],
+   "statements": [],
+   "meta": "",
+   "passageId": null,
+   "type": "multi",
+   "snapshot": "assets/questions/MAT-03_source.jpg",
+   "source": {
+    "subject": "Matematika",
+    "number": 3,
+    "file": "soal-tka-matematika-sd-kelas-6-pdf-drillo.pdf",
+    "page": 3,
+    "type": "multi",
+    "practiceNotOfficial": true
+   }
+  },
+  {
+   "id": "MAT-04",
+   "subject": "Matematika",
+   "number": 4,
+   "sourcePage": 3,
+   "stem": [
+    {
+     "t": "p",
+     "v": "Pada Juli 2024, pemerintah desa memiliki 1.500 kg beras untuk bantuan. Beras dikemas seluruhnya menggunakan karung jenis B."
+    },
+    {
+     "t": "img",
+     "src": "assets/questions/MAT04_fig2.png",
+     "w": 195,
+     "h": 138
+    },
+    {
+     "t": "p",
+     "v": "Sebanyak 450 keluarga menerima masing-masing satu karung. Berapa karung beras yang tersisa?"
+    }
+   ],
+   "options": [
+    {
+     "k": "A",
+     "text": "500 karung."
+    },
+    {
+     "k": "B",
+     "text": "300 karung."
+    },
+    {
+     "k": "C",
+     "text": "150 karung."
+    },
+    {
+     "k": "D",
+     "text": "50 karung."
+    }
+   ],
+   "statements": [],
+   "meta": "",
+   "passageId": null,
+   "type": "single",
+   "snapshot": "assets/questions/MAT-04_source.jpg",
+   "source": {
+    "subject": "Matematika",
+    "number": 4,
+    "file": "soal-tka-matematika-sd-kelas-6-pdf-drillo.pdf",
+    "page": 3,
+    "type": "single",
+    "practiceNotOfficial": true
+   }
+  },
+  {
+   "id": "MAT-05",
+   "subject": "Matematika",
+   "number": 5,
+   "sourcePage": 4,
+   "stem": [
+    {
+     "t": "p",
+     "v": "Sebuah usaha rumahan memproduksi keripik kentang. Kentang mentah disimpan dalam karung berikut."
+    },
+    {
+     "t": "img",
+     "src": "assets/questions/MAT05_fig1.png",
+     "w": 184,
+     "h": 138
+    },
+    {
+     "t": "p",
+     "v": "Dari satu karung, sebagian kentang diolah dan masih tersisa 4 kg. Setiap 1 kg kentang menghasilkan 6 bungkus keripik. Setiap kardus dapat memuat 12 bungkus. Perhitungan yang tepat untuk menentukan banyak kardus yang dibutuhkan adalah ...."
+    }
+   ],
+   "options": [
+    {
+     "k": "A",
+     "text": "(100 − 4) × 6 : 12"
+    },
+    {
+     "k": "B",
+     "text": "(100 − 4) : 6 × 12"
+    },
+    {
+     "k": "C",
+     "text": "(100 + 4) × 6 : 12"
+    },
+    {
+     "k": "D",
+     "text": "(100 + 4) : 6 × 12"
+    }
+   ],
+   "statements": [],
+   "meta": "",
+   "passageId": null,
+   "type": "single",
+   "snapshot": "assets/questions/MAT-05_source.jpg",
+   "source": {
+    "subject": "Matematika",
+    "number": 5,
+    "file": "soal-tka-matematika-sd-kelas-6-pdf-drillo.pdf",
+    "page": 4,
+    "type": "single",
+    "practiceNotOfficial": true
+   }
+  },
+  {
+   "id": "MAT-06",
+   "subject": "Matematika",
+   "number": 6,
+   "sourcePage": 4,
+   "stem": [
+    {
+     "t": "img",
+     "src": "assets/questions/MAT06_exp1.png",
+     "w": 161,
+     "h": 24
+    },
+    {
+     "t": "img",
+     "src": "assets/questions/MAT06_options.png",
+     "w": 233,
+     "h": 94
+    }
+   ],
+   "options": [
+    {
+     "k": "A",
+     "text": "Pilihan A"
+    },
+    {
+     "k": "B",
+     "text": "Pilihan B"
+    },
+    {
+     "k": "C",
+     "text": "Pilihan C"
+    },
+    {
+     "k": "D",
+     "text": "Pilihan D"
+    }
+   ],
+   "statements": [],
+   "meta": "",
+   "passageId": null,
+   "type": "single",
+   "snapshot": "assets/questions/MAT-06_source.jpg",
+   "source": {
+    "subject": "Matematika",
+    "number": 6,
+    "file": "soal-tka-matematika-sd-kelas-6-pdf-drillo.pdf",
+    "page": 4,
+    "type": "single",
+    "practiceNotOfficial": true
+   }
+  },
+  {
+   "id": "MAT-07",
+   "subject": "Matematika",
+   "number": 7,
+   "sourcePage": 4,
+   "stem": [
+    {
+     "t": "p",
+     "v": "Sebuah program mengikuti alur operasi bilangan berikut. Bilangan yang dimasukkan adalah bilangan bulat."
+    },
+    {
+     "t": "img",
+     "src": "assets/questions/MAT07_fig2.png",
+     "w": 92,
+     "h": 138
+    },
+    {
+     "t": "p",
+     "v": "Tentukan Benar atau Salah untuk setiap pernyataan atau gambar!"
+    }
+   ],
+   "options": [],
+   "statements": [
+    {
+     "n": 1,
+     "text": "Jika bilangan yang dimasukkan adalah bilangan ganjil, maka hasil akhir juga bilangan ganjil."
+    },
+    {
+     "n": 2,
+     "text": "Hasil akhir adalah nol jika bilangan yang dimasukkan adalah bilangan 0."
+    },
+    {
+     "n": 3,
+     "text": "Jika bilangan yang dimasukkan adalah bilangan genap, maka hasil akhir adalah bilangan kelipatan dua."
+    }
+   ],
+   "meta": "",
+   "passageId": null,
+   "labels": [
+    "Benar",
+    "Salah"
+   ],
+   "type": "matrix",
+   "snapshot": "assets/questions/MAT-07_source.jpg",
+   "source": {
+    "subject": "Matematika",
+    "number": 7,
+    "file": "soal-tka-matematika-sd-kelas-6-pdf-drillo.pdf",
+    "page": 4,
+    "type": "matrix",
+    "practiceNotOfficial": true
+   }
+  },
+  {
+   "id": "MAT-08",
+   "subject": "Matematika",
+   "number": 8,
+   "sourcePage": 5,
+   "stem": [
+    {
+     "t": "p",
+     "v": "Benda feromagnetik ditarik kuat oleh magnet, benda paramagnetik ditarik lemah, dan benda diamagnetik ditolak secara lemah oleh magnet."
+    },
+    {
+     "t": "img",
+     "src": "assets/questions/MAT08_fig1.png",
+     "w": 138,
+     "h": 138
+    },
+    {
+     "t": "p",
+     "v": "Dalam wadah terdapat 25 benda. Sebanyak 12 benda tergolong feromagnetik dan 7 benda paramagnetik. Sisanya diamagnetik. Setelah beberapa benda diamagnetik ditambahkan, jumlah benda diamagnetik menjadi 9. Berapa benda diamagnetik yang ditambahkan?"
+    }
+   ],
+   "options": [
+    {
+     "k": "A",
+     "text": "3 benda."
+    },
+    {
+     "k": "B",
+     "text": "5 benda."
+    },
+    {
+     "k": "C",
+     "text": "9 benda."
+    },
+    {
+     "k": "D",
+     "text": "15 benda."
+    }
+   ],
+   "statements": [],
+   "meta": "",
+   "passageId": null,
+   "type": "single",
+   "snapshot": "assets/questions/MAT-08_source.jpg",
+   "source": {
+    "subject": "Matematika",
+    "number": 8,
+    "file": "soal-tka-matematika-sd-kelas-6-pdf-drillo.pdf",
+    "page": 5,
+    "type": "single",
+    "practiceNotOfficial": true
+   }
+  },
+  {
+   "id": "MAT-09",
+   "subject": "Matematika",
+   "number": 9,
+   "sourcePage": 5,
+   "stem": [
+    {
+     "t": "p",
+     "v": "Di sebuah desa terdapat tiga kincir air untuk menghasilkan energi listrik. Energi listrik yang dihasilkan setiap hari adalah sebagai berikut."
+    },
+    {
+     "t": "img",
+     "src": "assets/questions/MAT09_exp1.png",
+     "w": 104,
+     "h": 37
+    },
+    {
+     "t": "img",
+     "src": "assets/questions/MAT09_exp2.png",
+     "w": 104,
+     "h": 23
+    },
+    {
+     "t": "p",
+     "v": "Seluruh energi yang dihasilkan selama dua hari disimpan dalam baterai dan sebagian digunakan warga. Abaikan kehilangan energi saat penyimpanan. Sisa energi dari kincir A adalah 42 Wh, B 13 Wh, dan C 30 Wh. Energi dari kincir mana saja yang telah digunakan warga lebih dari 150 Wh?"
+    },
+    {
+     "t": "p",
+     "v": "Pilih semua jawaban yang benar. Jawaban benar dapat lebih dari satu."
+    }
+   ],
+   "options": [
+    {
+     "k": "A",
+     "text": "Kincir A"
+    },
+    {
+     "k": "B",
+     "text": "Kincir B"
+    },
+    {
+     "k": "C",
+     "text": "Kincir C"
+    }
+   ],
+   "statements": [],
+   "meta": "",
+   "passageId": null,
+   "type": "multi",
+   "snapshot": "assets/questions/MAT-09_source.jpg",
+   "source": {
+    "subject": "Matematika",
+    "number": 9,
+    "file": "soal-tka-matematika-sd-kelas-6-pdf-drillo.pdf",
+    "page": 5,
+    "type": "multi",
+    "practiceNotOfficial": true
+   }
+  },
+  {
+   "id": "MAT-10",
+   "subject": "Matematika",
+   "number": 10,
+   "sourcePage": 6,
+   "stem": [
+    {
+     "t": "p",
+     "v": "Ikan salmon merupakan salah satu ikan yang mengandung berbagai zat gizi. Perhatikan informasi pada gambar."
+    },
+    {
+     "t": "img",
+     "src": "assets/questions/MAT10_fig1.png",
+     "w": 97,
+     "h": 138
+    },
+    {
+     "t": "p",
+     "v": "Jika satu sajian ikan salmon mengandung 80 gram protein, berapa porsi salmon dalam sajian tersebut?"
+    }
+   ],
+   "options": [
+    {
+     "k": "A",
+     "text": "8 porsi."
+    },
+    {
+     "k": "B",
+     "text": "6 porsi"
+    },
+    {
+     "k": "C",
+     "text": "4 porsi."
+    },
+    {
+     "k": "D",
+     "text": "2 porsi."
+    }
+   ],
+   "statements": [],
+   "meta": "",
+   "passageId": null,
+   "type": "single",
+   "snapshot": "assets/questions/MAT-10_source.jpg",
+   "source": {
+    "subject": "Matematika",
+    "number": 10,
+    "file": "soal-tka-matematika-sd-kelas-6-pdf-drillo.pdf",
+    "page": 6,
+    "type": "single",
+    "practiceNotOfficial": true
+   }
+  },
+  {
+   "id": "MAT-11",
+   "subject": "Matematika",
+   "number": 11,
+   "sourcePage": 6,
+   "stem": [
+    {
+     "t": "p",
+     "v": "Keju dapat dibuat dari susu segar, cuka, dan garam. Perhatikan bahan serta proses pembuatan berikut."
+    },
+    {
+     "t": "img",
+     "src": "assets/questions/MAT11_fig1.png",
+     "w": 214,
+     "h": 138
+    },
+    {
+     "t": "img",
+     "src": "assets/questions/MAT11_fig3.png",
+     "w": 294,
+     "h": 133
+    },
+    {
+     "t": "p",
+     "v": "Setiap resep membutuhkan 4 gram garam. Seseorang akan membuat keju sebanyak 5 kali resep awal. Persediaannya adalah 2.000 mL susu, 140 mL cuka, dan 16 gram garam."
+    },
+    {
+     "t": "p",
+     "v": "Tentukan Benar atau Salah untuk setiap pernyataan atau gambar!"
+    }
+   ],
+   "options": [],
+   "statements": [
+    {
+     "n": 1,
+     "text": "Seharusnya disediakan garam sebanyak 20 gram."
+    },
+    {
+     "n": 2,
+     "text": "Terdapat kekurangan cuka sebanyak 40 mL."
+    },
+    {
+     "n": 3,
+     "text": "Tidak perlu tambahan susu sapi segar."
+    }
+   ],
+   "meta": "",
+   "passageId": null,
+   "labels": [
+    "Benar",
+    "Salah"
+   ],
+   "type": "matrix",
+   "snapshot": "assets/questions/MAT-11_source.jpg",
+   "source": {
+    "subject": "Matematika",
+    "number": 11,
+    "file": "soal-tka-matematika-sd-kelas-6-pdf-drillo.pdf",
+    "page": 6,
+    "type": "matrix",
+    "practiceNotOfficial": true
+   }
+  },
+  {
+   "id": "MAT-12",
+   "subject": "Matematika",
+   "number": 12,
+   "sourcePage": 7,
+   "stem": [
+    {
+     "t": "p",
+     "v": "Linda dan Vidya mencuci pakaian di tempat laundry yang sama pada jam yang sama. Jadwal kedatangan mereka mengikuti gambar berikut."
+    },
+    {
+     "t": "img",
+     "src": "assets/questions/MAT12_fig1.png",
+     "w": 294,
+     "h": 134
+    },
+    {
+     "t": "img",
+     "src": "assets/questions/MAT12_fig2.png",
+     "w": 502,
+     "h": 184
+    },
+    {
+     "t": "p",
+     "v": "Linda datang setiap 8 hari dan Vidya setiap 6 hari. Pada 10 Agustus 2024 mereka bertemu. Pada tanggal berapa saja mereka akan bertemu kembali selama September dan Oktober 2024?"
+    },
+    {
+     "t": "p",
+     "v": "Pilih semua jawaban yang benar. Jawaban benar dapat lebih dari satu."
+    }
+   ],
+   "options": [
+    {
+     "k": "A",
+     "text": "3 September 2024"
+    },
+    {
+     "k": "B",
+     "text": "27 September 2024"
+    },
+    {
+     "k": "C",
+     "text": "21 Oktober 2024"
+    }
+   ],
+   "statements": [],
+   "meta": "",
+   "passageId": null,
+   "type": "multi",
+   "snapshot": "assets/questions/MAT-12_source.jpg",
+   "source": {
+    "subject": "Matematika",
+    "number": 12,
+    "file": "soal-tka-matematika-sd-kelas-6-pdf-drillo.pdf",
+    "page": 7,
+    "type": "multi",
+    "practiceNotOfficial": true
+   }
+  },
+  {
+   "id": "MAT-13",
+   "subject": "Matematika",
+   "number": 13,
+   "sourcePage": 8,
+   "stem": [
+    {
+     "t": "p",
+     "v": "Perajin kayu membuat hiasan dinding berbentuk huruf berikut."
+    },
+    {
+     "t": "img",
+     "src": "assets/questions/MAT13_fig1.png",
+     "w": 184,
+     "h": 138
+    },
+    {
+     "t": "p",
+     "v": "Anggap huruf tersebut sebagai satu bidang datar. Bagaimana ciri-cirinya?"
+    },
+    {
+     "t": "p",
+     "v": "Tentukan Benar atau Salah untuk setiap pernyataan atau gambar!"
+    }
+   ],
+   "options": [],
+   "statements": [
+    {
+     "n": 1,
+     "text": "Memiliki 12 sisi."
+    },
+    {
+     "n": 2,
+     "text": "Memiliki 12 titik sudut."
+    },
+    {
+     "n": 3,
+     "text": "Memiliki 10 sudut siku-siku (sudut dalam 90°)."
+    }
+   ],
+   "meta": "",
+   "passageId": null,
+   "labels": [
+    "Benar",
+    "Salah"
+   ],
+   "type": "matrix",
+   "snapshot": "assets/questions/MAT-13_source.jpg",
+   "source": {
+    "subject": "Matematika",
+    "number": 13,
+    "file": "soal-tka-matematika-sd-kelas-6-pdf-drillo.pdf",
+    "page": 8,
+    "type": "matrix",
+    "practiceNotOfficial": true
+   }
+  },
+  {
+   "id": "MAT-14",
+   "subject": "Matematika",
+   "number": 14,
+   "sourcePage": 8,
+   "stem": [
+    {
+     "t": "p",
+     "v": "Gambar berikut memperlihatkan segi banyak yang dapat dibagi menjadi beberapa bangun datar tanpa tumpang tindih."
+    },
+    {
+     "t": "img",
+     "src": "assets/questions/MAT14_fig1.png",
+     "w": 141,
+     "h": 138
+    },
+    {
+     "t": "p",
+     "v": "Apakah setiap susunan berikut dapat membentuk segi banyak tersebut?"
+    },
+    {
+     "t": "p",
+     "v": "Tentukan Benar atau Salah untuk setiap pernyataan atau gambar!"
+    }
+   ],
+   "options": [],
+   "statements": [
+    {
+     "n": 1,
+     "text": "3 segitiga dan 1 persegi panjang."
+    },
+    {
+     "n": 2,
+     "text": "4 segitiga dan 1 trapesium."
+    },
+    {
+     "n": 3,
+     "text": "5 segitiga dan 1 layang-layang."
+    }
+   ],
+   "meta": "",
+   "passageId": null,
+   "labels": [
+    "Benar",
+    "Salah"
+   ],
+   "type": "matrix",
+   "snapshot": "assets/questions/MAT-14_source.jpg",
+   "source": {
+    "subject": "Matematika",
+    "number": 14,
+    "file": "soal-tka-matematika-sd-kelas-6-pdf-drillo.pdf",
+    "page": 8,
+    "type": "matrix",
+    "practiceNotOfficial": true
+   }
+  },
+  {
+   "id": "MAT-15",
+   "subject": "Matematika",
+   "number": 15,
+   "sourcePage": 9,
+   "stem": [
+    {
+     "t": "p",
+     "v": "Perhatikan susunan kubus berukuran sama berikut."
+    },
+    {
+     "t": "img",
+     "src": "assets/questions/MAT15_fig1.png",
+     "w": 129,
+     "h": 138
+    },
+    {
+     "t": "p",
+     "v": "Setiap kubus yang tidak menyentuh lantai ditopang oleh kubus tepat di bawahnya. Berapa jumlah kubus paling sedikit yang diperlukan untuk membentuk susunan tersebut?"
+    }
+   ],
+   "options": [
+    {
+     "k": "A",
+     "text": "12"
+    },
+    {
+     "k": "B",
+     "text": "13"
+    },
+    {
+     "k": "C",
+     "text": "14"
+    },
+    {
+     "k": "D",
+     "text": "15"
+    }
+   ],
+   "statements": [],
+   "meta": "",
+   "passageId": null,
+   "type": "single",
+   "snapshot": "assets/questions/MAT-15_source.jpg",
+   "source": {
+    "subject": "Matematika",
+    "number": 15,
+    "file": "soal-tka-matematika-sd-kelas-6-pdf-drillo.pdf",
+    "page": 9,
+    "type": "single",
+    "practiceNotOfficial": true
+   }
+  },
+  {
+   "id": "MAT-16",
+   "subject": "Matematika",
+   "number": 16,
+   "sourcePage": 9,
+   "stem": [
+    {
+     "t": "p",
+     "v": "Manakah hasil pengukuran yang masuk akal?"
+    },
+    {
+     "t": "p",
+     "v": "Pilih semua jawaban yang benar. Jawaban benar dapat lebih dari satu."
+    }
+   ],
+   "options": [
+    {
+     "k": "A",
+     "text": "Tinggi tiang bendera di sekolah adalah 8 meter."
+    },
+    {
+     "k": "B",
+     "text": "Jarak rumah ke sekolah adalah 30 milimeter."
+    },
+    {
+     "k": "C",
+     "text": "Lebar buku tulis sekitar 20 sentimeter."
+    }
+   ],
+   "statements": [],
+   "meta": "",
+   "passageId": null,
+   "type": "multi",
+   "snapshot": "assets/questions/MAT-16_source.jpg",
+   "source": {
+    "subject": "Matematika",
+    "number": 16,
+    "file": "soal-tka-matematika-sd-kelas-6-pdf-drillo.pdf",
+    "page": 9,
+    "type": "multi",
+    "practiceNotOfficial": true
+   }
+  },
+  {
+   "id": "MAT-17",
+   "subject": "Matematika",
+   "number": 17,
+   "sourcePage": 9,
+   "stem": [
+    {
+     "t": "p",
+     "v": "Dewi dan temannya mengisi empat botol dengan air berwarna. Ukuran dan bentuk semua botol sama. Botol A berisi 450 mL air merah, B berisi 530 mL air hijau, C berisi 540 mL air kuning, dan D berisi 470 mL air biru. Manakah gambar yang tepat menunjukkan urutan tinggi permukaan air?"
+    }
+   ],
+   "options": [
+    {
+     "k": "A",
+     "text": "",
+     "imgs": [
+      "assets/questions/MAT17_optA_1.png"
+     ]
+    },
+    {
+     "k": "B",
+     "text": "",
+     "imgs": [
+      "assets/questions/MAT17_optB_1.png"
+     ]
+    },
+    {
+     "k": "C",
+     "text": "",
+     "imgs": [
+      "assets/questions/MAT17_optC_1.png"
+     ]
+    },
+    {
+     "k": "D",
+     "text": "",
+     "imgs": [
+      "assets/questions/MAT17_optD_1.png"
+     ]
+    }
+   ],
+   "statements": [],
+   "meta": "",
+   "passageId": null,
+   "type": "single",
+   "snapshot": "assets/questions/MAT-17_source.jpg",
+   "source": {
+    "subject": "Matematika",
+    "number": 17,
+    "file": "soal-tka-matematika-sd-kelas-6-pdf-drillo.pdf",
+    "page": 9,
+    "type": "single",
+    "practiceNotOfficial": true
+   }
+  },
+  {
+   "id": "MAT-18",
+   "subject": "Matematika",
+   "number": 18,
+   "sourcePage": 10,
+   "stem": [
+    {
+     "t": "p",
+     "v": "Bu Halimah menjual cireng isi ayam suwir. Berikut bahan yang digunakan beserta massanya."
+    },
+    {
+     "t": "img",
+     "src": "assets/questions/MAT18_fig1.png",
+     "w": 184,
+     "h": 138
+    },
+    {
+     "t": "p",
+     "v": "Apakah posisi neraca pada setiap gambar sesuai dengan massa bahan?"
+    },
+    {
+     "t": "p",
+     "v": "Tentukan Benar atau Salah untuk setiap pernyataan atau gambar!"
+    }
+   ],
+   "options": [],
+   "statements": [
+    {
+     "n": 1,
+     "text": "",
+     "imgs": [
+      "assets/questions/MAT18_st1_1.png"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "",
+     "imgs": [
+      "assets/questions/MAT18_st2_1.png"
+     ]
+    },
+    {
+     "n": 3,
+     "text": "",
+     "imgs": [
+      "assets/questions/MAT18_st3_1.png"
+     ]
+    }
+   ],
+   "meta": "",
+   "passageId": null,
+   "labels": [
+    "Benar",
+    "Salah"
+   ],
+   "type": "matrix",
+   "snapshot": "assets/questions/MAT-18_source.jpg",
+   "source": {
+    "subject": "Matematika",
+    "number": 18,
+    "file": "soal-tka-matematika-sd-kelas-6-pdf-drillo.pdf",
+    "page": 10,
+    "type": "matrix",
+    "practiceNotOfficial": true
+   }
+  },
+  {
+   "id": "MAT-19",
+   "subject": "Matematika",
+   "number": 19,
+   "sourcePage": 11,
+   "stem": [
+    {
+     "t": "p",
+     "v": "Bu Nina memasak makanan untuk keluarganya. Waktu mulai dan selesai ditunjukkan oleh gambar jam berikut."
+    },
+    {
+     "t": "img",
+     "src": "assets/questions/MAT19_fig1.png",
+     "w": 245,
+     "h": 138
+    },
+    {
+     "t": "p",
+     "v": "Berapa lama Bu Nina memasak makanan tersebut?"
+    }
+   ],
+   "options": [
+    {
+     "k": "A",
+     "text": "2 jam 10 menit."
+    },
+    {
+     "k": "B",
+     "text": "2 jam 40 menit."
+    },
+    {
+     "k": "C",
+     "text": "3 jam 10 menit."
+    },
+    {
+     "k": "D",
+     "text": "3 jam 40 menit."
+    }
+   ],
+   "statements": [],
+   "meta": "",
+   "passageId": null,
+   "type": "single",
+   "snapshot": "assets/questions/MAT-19_source.jpg",
+   "source": {
+    "subject": "Matematika",
+    "number": 19,
+    "file": "soal-tka-matematika-sd-kelas-6-pdf-drillo.pdf",
+    "page": 11,
+    "type": "single",
+    "practiceNotOfficial": true
+   }
+  },
+  {
+   "id": "MAT-20",
+   "subject": "Matematika",
+   "number": 20,
+   "sourcePage": 11,
+   "stem": [
+    {
+     "t": "p",
+     "v": "Perhatikan sketsa bangun datar berikut. Sisi dengan tanda yang sama memiliki panjang yang sama."
+    },
+    {
+     "t": "img",
+     "src": "assets/questions/MAT20_fig1.png",
+     "w": 219,
+     "h": 138
+    },
+    {
+     "t": "p",
+     "v": "Keliling bangun tersebut adalah ...."
+    }
+   ],
+   "options": [
+    {
+     "k": "A",
+     "text": "46 cm"
+    },
+    {
+     "k": "B",
+     "text": "50 cm"
+    },
+    {
+     "k": "C",
+     "text": "56 cm"
+    },
+    {
+     "k": "D",
+     "text": "60 cm"
+    }
+   ],
+   "statements": [],
+   "meta": "",
+   "passageId": null,
+   "type": "single",
+   "snapshot": "assets/questions/MAT-20_source.jpg",
+   "source": {
+    "subject": "Matematika",
+    "number": 20,
+    "file": "soal-tka-matematika-sd-kelas-6-pdf-drillo.pdf",
+    "page": 11,
+    "type": "single",
+    "practiceNotOfficial": true
+   }
+  },
+  {
+   "id": "MAT-21",
+   "subject": "Matematika",
+   "number": 21,
+   "sourcePage": 11,
+   "stem": [
+    {
+     "t": "p",
+     "v": "Segi banyak berikut dapat dibagi menjadi beberapa segitiga berukuran sama. Luas satu segitiga yang diarsir adalah 16 cm2."
+    },
+    {
+     "t": "img",
+     "src": "assets/questions/MAT21_fig2.png",
+     "w": 211,
+     "h": 138
+    },
+    {
+     "t": "p",
+     "v": "Berapakah luas segi banyak tersebut?"
+    }
+   ],
+   "options": [
+    {
+     "k": "A",
+     "text": "176 cm2."
+    },
+    {
+     "k": "B",
+     "text": "160 cm2."
+    },
+    {
+     "k": "C",
+     "text": "144 cm2."
+    },
+    {
+     "k": "D",
+     "text": "128 cm2."
+    }
+   ],
+   "statements": [],
+   "meta": "",
+   "passageId": null,
+   "type": "single",
+   "snapshot": "assets/questions/MAT-21_source.jpg",
+   "source": {
+    "subject": "Matematika",
+    "number": 21,
+    "file": "soal-tka-matematika-sd-kelas-6-pdf-drillo.pdf",
+    "page": 11,
+    "type": "single",
+    "practiceNotOfficial": true
+   }
+  },
+  {
+   "id": "MAT-22",
+   "subject": "Matematika",
+   "number": 22,
+   "sourcePage": 12,
+   "stem": [
+    {
+     "t": "p",
+     "v": "Jimmi ingin membeli dua lukisan dari pameran. Ukuran kelima lukisan terlihat pada gambar."
+    },
+    {
+     "t": "img",
+     "src": "assets/questions/MAT22_fig1.png",
+     "w": 238,
+     "h": 138
+    },
+    {
+     "t": "p",
+     "v": "Ia menyediakan luas maksimum 4.800 cm2 untuk kedua lukisan. Jika hanya jumlah luas yang diperhitungkan, pasangan lukisan mana yang tidak melebihi batas tersebut?"
+    }
+   ],
+   "options": [
+    {
+     "k": "A",
+     "text": "Lukisan A dan B"
+    },
+    {
+     "k": "B",
+     "text": "Lukisan C dan D"
+    },
+    {
+     "k": "C",
+     "text": "Lukisan E dan A"
+    },
+    {
+     "k": "D",
+     "text": "Lukisan B dan D"
+    }
+   ],
+   "statements": [],
+   "meta": "",
+   "passageId": null,
+   "type": "single",
+   "snapshot": "assets/questions/MAT-22_source.jpg",
+   "source": {
+    "subject": "Matematika",
+    "number": 22,
+    "file": "soal-tka-matematika-sd-kelas-6-pdf-drillo.pdf",
+    "page": 12,
+    "type": "single",
+    "practiceNotOfficial": true
+   }
+  },
+  {
+   "id": "MAT-23",
+   "subject": "Matematika",
+   "number": 23,
+   "sourcePage": 12,
+   "stem": [
+    {
+     "t": "p",
+     "v": "Warga Desa Makmur membuat kerajinan keset dari kain perca. Berikut tiga jenis keset yang diproduksi."
+    },
+    {
+     "t": "img",
+     "src": "assets/questions/MAT23_fig1.png",
+     "w": 294,
+     "h": 101
+    },
+    {
+     "t": "p",
+     "v": "Ada pesanan keset jenis 2 dengan satu hiasan pada setiap titik sudut. Berapa banyak hiasan pada satu keset tersebut?"
+    }
+   ],
+   "options": [
+    {
+     "k": "A",
+     "text": "2 hiasan"
+    },
+    {
+     "k": "B",
+     "text": "4 hiasan"
+    },
+    {
+     "k": "C",
+     "text": "5 hiasan"
+    },
+    {
+     "k": "D",
+     "text": "6 hiasan"
+    }
+   ],
+   "statements": [],
+   "meta": "",
+   "passageId": null,
+   "type": "single",
+   "snapshot": "assets/questions/MAT-23_source.jpg",
+   "source": {
+    "subject": "Matematika",
+    "number": 23,
+    "file": "soal-tka-matematika-sd-kelas-6-pdf-drillo.pdf",
+    "page": 12,
+    "type": "single",
+    "practiceNotOfficial": true
+   }
+  },
+  {
+   "id": "MAT-24",
+   "subject": "Matematika",
+   "number": 24,
+   "sourcePage": 13,
+   "stem": [
+    {
+     "t": "p",
+     "v": "Keset produksi Desa Makmur dikemas untuk dikirim. Massa setiap jenis keset terlihat pada gambar."
+    },
+    {
+     "t": "img",
+     "src": "assets/questions/MAT24_fig1.png",
+     "w": 294,
+     "h": 102
+    },
+    {
+     "t": "p",
+     "v": "Satu kardus harus berisi tepat dua jenis keset berbeda, dengan setidaknya satu keset dari setiap jenis yang dipilih. Jumlah keset harus sebanyak mungkin dan total massa tidak boleh melebihi 10 kg. Tentukan apakah jumlah berikut merupakan jumlah maksimum yang dapat dicapai."
+    },
+    {
+     "t": "p",
+     "v": "Tentukan Benar atau Salah untuk setiap pernyataan atau gambar!"
+    }
+   ],
+   "options": [],
+   "statements": [
+    {
+     "n": 1,
+     "text": "12 buah keset."
+    },
+    {
+     "n": 2,
+     "text": "7 buah keset."
+    },
+    {
+     "n": 3,
+     "text": "6 buah keset."
+    }
+   ],
+   "meta": "",
+   "passageId": null,
+   "labels": [
+    "Benar",
+    "Salah"
+   ],
+   "type": "matrix",
+   "snapshot": "assets/questions/MAT-24_source.jpg",
+   "source": {
+    "subject": "Matematika",
+    "number": 24,
+    "file": "soal-tka-matematika-sd-kelas-6-pdf-drillo.pdf",
+    "page": 13,
+    "type": "matrix",
+    "practiceNotOfficial": true
+   }
+  },
+  {
+   "id": "MAT-25",
+   "subject": "Matematika",
+   "number": 25,
+   "sourcePage": 13,
+   "stem": [
+    {
+     "t": "p",
+     "v": "Perhatikan dua posisi bukaan gunting berikut."
+    },
+    {
+     "t": "img",
+     "src": "assets/questions/MAT25_fig1.png",
+     "w": 182,
+     "h": 138
+    },
+    {
+     "t": "p",
+     "v": "Rani membuka gunting dari posisi A ke posisi B. Sudut pada posisi B lebih besar daripada posisi A, tetapi kurang dari dua kali sudut semula. Manakah ukuran sudut yang mungkin terbentuk pada posisi B?"
+    },
+    {
+     "t": "p",
+     "v": "Pilih semua jawaban yang benar. Jawaban benar dapat lebih dari satu."
+    }
+   ],
+   "options": [
+    {
+     "k": "A",
+     "text": "29∘"
+    },
+    {
+     "k": "B",
+     "text": "51∘"
+    },
+    {
+     "k": "C",
+     "text": "63∘"
+    }
+   ],
+   "statements": [],
+   "meta": "",
+   "passageId": null,
+   "type": "multi",
+   "snapshot": "assets/questions/MAT-25_source.jpg",
+   "source": {
+    "subject": "Matematika",
+    "number": 25,
+    "file": "soal-tka-matematika-sd-kelas-6-pdf-drillo.pdf",
+    "page": 13,
+    "type": "multi",
+    "practiceNotOfficial": true
+   }
+  },
+  {
+   "id": "MAT-26",
+   "subject": "Matematika",
+   "number": 26,
+   "sourcePage": 13,
+   "stem": [
+    {
+     "t": "p",
+     "v": "Sebuah usaha roti mempunyai cabang Jakarta dan Tangerang. Diagram berikut menunjukkan jumlah roti yang diproduksi setiap bulan."
+    },
+    {
+     "t": "img",
+     "src": "assets/questions/MAT26_fig1.png",
+     "w": 230,
+     "h": 126
+    },
+    {
+     "t": "img",
+     "src": "assets/questions/MAT26_fig2.png",
+     "w": 231,
+     "h": 126
+    },
+    {
+     "t": "p",
+     "v": "Manakah diagram yang tepat menunjukkan gabungan produksi kedua cabang?"
+    }
+   ],
+   "options": [
+    {
+     "k": "A",
+     "text": "",
+     "imgs": [
+      "assets/questions/MAT26_optA_1.png"
+     ]
+    },
+    {
+     "k": "B",
+     "text": "",
+     "imgs": [
+      "assets/questions/MAT26_optB_1.png"
+     ]
+    },
+    {
+     "k": "C",
+     "text": "",
+     "imgs": [
+      "assets/questions/MAT26_optC_1.png"
+     ]
+    },
+    {
+     "k": "D",
+     "text": "",
+     "imgs": [
+      "assets/questions/MAT26_optD_1.png"
+     ]
+    }
+   ],
+   "statements": [],
+   "meta": "",
+   "passageId": null,
+   "type": "single",
+   "snapshot": "assets/questions/MAT-26_source.jpg",
+   "source": {
+    "subject": "Matematika",
+    "number": 26,
+    "file": "soal-tka-matematika-sd-kelas-6-pdf-drillo.pdf",
+    "page": 13,
+    "type": "single",
+    "practiceNotOfficial": true
+   }
+  },
+  {
+   "id": "MAT-27",
+   "subject": "Matematika",
+   "number": 27,
+   "sourcePage": 15,
+   "stem": [
+    {
+     "t": "p",
+     "v": "Screen time adalah waktu yang digunakan untuk menonton televisi, memakai komputer, laptop, ponsel, atau bermain gim. Dalam latihan ini, Siska menetapkan batas total screen time 2 jam per hari sekolah dan 2,5 jam per hari libur. Berikut catatan penggunaan Siska."
+    },
+    {
+     "t": "img",
+     "src": "assets/questions/MAT27_fig1.png",
+     "w": 275,
+     "h": 138
+    },
+    {
+     "t": "p",
+     "v": "Anggap setiap aktivitas dilakukan pada waktu yang berbeda. Berapa saja pengurangan total screen time pada hari sekolah yang membuat waktu penggunaan tidak melebihi 2 jam?"
+    },
+    {
+     "t": "p",
+     "v": "Pilih semua jawaban yang benar. Jawaban benar dapat lebih dari satu."
+    }
+   ],
+   "options": [
+    {
+     "k": "A",
+     "text": "6 jam"
+    },
+    {
+     "k": "B",
+     "text": "5 jam"
+    },
+    {
+     "k": "C",
+     "text": "4 jam"
+    }
+   ],
+   "statements": [],
+   "meta": "",
+   "passageId": null,
+   "type": "multi",
+   "snapshot": "assets/questions/MAT-27_source.jpg",
+   "source": {
+    "subject": "Matematika",
+    "number": 27,
+    "file": "soal-tka-matematika-sd-kelas-6-pdf-drillo.pdf",
+    "page": 15,
+    "type": "multi",
+    "practiceNotOfficial": true
+   }
+  },
+  {
+   "id": "MAT-28",
+   "subject": "Matematika",
+   "number": 28,
+   "sourcePage": 15,
+   "stem": [
+    {
+     "t": "p",
+     "v": "Pak Fajar mengelola kantin sekolah. Diagram berikut menunjukkan banyak murid yang membeli setiap menu pada hari Kamis."
+    },
+    {
+     "t": "img",
+     "src": "assets/questions/MAT28_fig2.png",
+     "w": 155,
+     "h": 138
+    },
+    {
+     "t": "p",
+     "v": "Berapa banyak murid yang membeli telur gulung?"
+    }
+   ],
+   "options": [
+    {
+     "k": "A",
+     "text": "22"
+    },
+    {
+     "k": "B",
+     "text": "23"
+    },
+    {
+     "k": "C",
+     "text": "24"
+    },
+    {
+     "k": "D",
+     "text": "25"
+    }
+   ],
+   "statements": [],
+   "meta": "",
+   "passageId": null,
+   "type": "single",
+   "snapshot": "assets/questions/MAT-28_source.jpg",
+   "source": {
+    "subject": "Matematika",
+    "number": 28,
+    "file": "soal-tka-matematika-sd-kelas-6-pdf-drillo.pdf",
+    "page": 15,
+    "type": "single",
+    "practiceNotOfficial": true
+   }
+  },
+  {
+   "id": "MAT-29",
+   "subject": "Matematika",
+   "number": 29,
+   "sourcePage": 16,
+   "stem": [
+    {
+     "t": "p",
+     "v": "Diagram berikut menunjukkan jumlah gunung api aktif di beberapa negara."
+    },
+    {
+     "t": "img",
+     "src": "assets/questions/MAT29_fig1.png",
+     "w": 226,
+     "h": 138
+    },
+    {
+     "t": "p",
+     "v": "Dalam sebuah simulasi, setiap gunung api aktif dianggap dapat menghasilkan daya listrik yang sama besar. Jika seluruh gunung api aktif di Tonga menghasilkan total daya listrik sebesar 450 MW, tentukan Benar atau Salah untuk setiap pernyataan berikut!"
+    }
+   ],
+   "options": [],
+   "statements": [
+    {
+     "n": 1,
+     "text": "Total daya listrik yang dihasilkan gunung api aktif di Rusia adalah 1.350 MW."
+    },
+    {
+     "n": 2,
+     "text": "Total daya listrik yang dihasilkan gunung api aktif di Vanuatu adalah 450 MW."
+    },
+    {
+     "n": 3,
+     "text": "Total daya listrik yang dihasilkan gunung api aktif di Papua Nugini adalah 550 MW."
+    }
+   ],
+   "meta": "",
+   "passageId": null,
+   "labels": [
+    "Benar",
+    "Salah"
+   ],
+   "type": "matrix",
+   "snapshot": "assets/questions/MAT-29_source.jpg",
+   "source": {
+    "subject": "Matematika",
+    "number": 29,
+    "file": "soal-tka-matematika-sd-kelas-6-pdf-drillo.pdf",
+    "page": 16,
+    "type": "matrix",
+    "practiceNotOfficial": true
+   }
+  },
+  {
+   "id": "MAT-30",
+   "subject": "Matematika",
+   "number": 30,
+   "sourcePage": 16,
+   "stem": [
+    {
+     "t": "p",
+     "v": "SD Pelita mengadakan karya wisata ke Monumen Nasional. Pak Amir mendata siswa kelas 6 yang mengikuti kegiatan tersebut."
+    },
+    {
+     "t": "img",
+     "src": "assets/questions/MAT30_fig2.png",
+     "w": 234,
+     "h": 138
+    },
+    {
+     "t": "p",
+     "v": "Seluruh siswa kelas 6A, 6B, dan 6C menempati satu bus berkapasitas 72 siswa. Semua kursi siswa terisi. Berapa banyak siswa kelas 6C yang mengikuti kegiatan karya wisata?"
+    }
+   ],
+   "options": [
+    {
+     "k": "A",
+     "text": "22 siswa."
+    },
+    {
+     "k": "B",
+     "text": "23 siswa."
+    },
+    {
+     "k": "C",
+     "text": "24 siswa."
+    },
+    {
+     "k": "D",
+     "text": "25 siswa."
+    }
+   ],
+   "statements": [],
+   "meta": "",
+   "passageId": null,
+   "type": "single",
+   "snapshot": "assets/questions/MAT-30_source.jpg",
+   "source": {
+    "subject": "Matematika",
+    "number": 30,
+    "file": "soal-tka-matematika-sd-kelas-6-pdf-drillo.pdf",
+    "page": 16,
+    "type": "single",
+    "practiceNotOfficial": true
+   }
+  }
+ ],
+ "passages": {
+  "T1": {
+   "id": "T1",
+   "title": "Jumat Bersepeda di SD Cahaya Nusantara",
+   "intro": "Bacalah teks berikut untuk menjawab soal nomor 1 sampai 4.",
+   "paras": [
+    "SD Cahaya Nusantara punya program baru. Namanya Jumat Bersepeda. Program ini dimulai bulan Agustus. Setiap Jumat, siswa datang naik sepeda.",
+    "Sebelum berangkat, siswa memeriksa sepedanya. Mereka mengecek rem dan ban. Setelah itu, mereka memakai helm. Siswa kelas satu dan dua diantar orang tua. Mereka bersepeda didampingi ayah atau ibu.",
+    "Sekolah menyediakan tempat parkir khusus. Tempat itu ada di samping lapangan. Pak Darto, penjaga sekolah, mengatur sepeda dengan rapi. Setiap sepeda diberi nomor.",
+    "Program ini membawa banyak manfaat. Siswa menjadi lebih bugar. Dulu banyak orang tua mengantar dengan mobil dan motor. Kini jalan di depan sekolah tidak macet lagi. Udara pagi juga terasa lebih segar.",
+    "Pada bulan pertama, ada empat puluh siswa yang bersepeda. Sekarang jumlahnya sudah seratus dua puluh siswa. Sekolah memberi stiker bintang kepada siswa yang rutin bersepeda. Stiker itu ditempel di papan kelas.",
+    "Bulan depan, sekolah akan mengadakan pemeriksaan sepeda gratis. Kegiatan itu dibantu bengkel milik Pak Yusuf. Siswa cukup membawa sepedanya ke sekolah."
+   ],
+   "poem": false
+  },
+  "T2": {
+   "id": "T2",
+   "title": "Kue untuk Bu Rani",
+   "intro": "Bacalah teks berikut untuk menjawab soal nomor 5 sampai 7.",
+   "paras": [
+    "Besok Bu Rani berulang tahun. Bu Rani adalah wali kelasku. Aku ingin memberinya hadiah. Aku memutuskan membuat kue pisang. Kue itu kesukaan Bu Rani. Aku pernah melihat Ibu membuatnya.",
+    "Sore itu aku mulai memasak. Ibu membantuku menyiapkan bahan. Adonan kumasukkan ke dalam oven. Ibu berpesan agar aku menunggu tiga puluh menit.",
+    "Aku malah asyik menonton kartun. Tiba-tiba tercium bau hangus. Aku berlari ke dapur. Kue pisangku sudah gosong. Mataku langsung berkaca-kaca. Aku menyesal tidak mendengar pesan Ibu. Hadiahku hampir gagal.",
+    "Ibu mengusap kepalaku. \"Tidak apa-apa. Kita coba lagi,\" katanya. Aku mengaku salah karena lalai. Kali ini aku duduk di dekat oven. Aku memasang pengingat di jam dinding. Tiga puluh menit kemudian, kue matang dengan sempurna.",
+    "Esok paginya kue itu kuberikan kepada Bu Rani. Teman-teman bernyanyi bersama. Bu Rani tersenyum lebar. \"Terima kasih, Tia. Kuenya enak sekali,\" ujarnya. Hatiku terasa hangat. Aku belajar satu hal penting. Pekerjaan kecil pun perlu perhatian penuh."
+   ],
+   "poem": false
+  },
+  "T3": {
+   "id": "T3",
+   "title": "Kupu-Kupu Berganti Rupa",
+   "intro": "Bacalah teks berikut untuk menjawab soal nomor 8 sampai 10.",
+   "paras": [
+    "Kupu-kupu tidak langsung lahir bersayap. Ia berganti rupa beberapa kali. Peristiwa ini disebut metamorfosis. Kata itu berarti perubahan bentuk. Ada empat tahap yang dilalui kupu-kupu.",
+    "Mula-mula, kupu-kupu betina bertelur. Telurnya diletakkan di balik daun. Ukurannya sangat kecil, seperti butiran pasir. Beberapa hari kemudian, telur itu menetas.",
+    "Dari telur keluar seekor ulat. Ulat sangat rakus makan daun. Tubuhnya cepat bertambah besar. Ulat berganti kulit beberapa kali. Kulit lama menjadi terlalu sempit. Kulit baru tumbuh menggantikannya.",
+    "Setelah cukup besar, ulat berhenti makan. Ia menggantung di ranting. Tubuhnya lalu terbungkus kulit yang keras. Bungkus itu disebut kepompong. Di dalam kepompong, ulat tidak bergerak. Namun, tubuhnya sedang berubah.",
+    "Sekitar dua minggu kemudian, kepompong terbuka. Seekor kupu-kupu keluar perlahan. Sayapnya masih basah dan lemas. Kupu-kupu menunggu sayapnya kering. Setelah itu, ia terbang mencari bunga. Kupu-kupu mengisap madu bunga. Saat hinggap, ia membantu bunga menjadi buah.",
+    "Kupu-kupu dewasa kemudian bertelur lagi. Begitulah siklus hidup kupu-kupu terus berulang."
+   ],
+   "poem": false
+  },
+  "T4": {
+   "id": "T4",
+   "title": "Puisi \"Hujan Sore\"",
+   "intro": "Bacalah teks berikut untuk menjawab soal nomor 11 sampai 13.",
+   "paras": [
+    "Langit menangis sore ini\nTitik air menari di genting\nTik tik tik, lagunya berbunyi\nKodok bernyanyi di parit yang bening",
+    "Aku duduk di dekat jendela\nTeh hangat buatan Nenek di tangan\nBau tanah basah menyapa\nHatiku tenang, penuh kedamaian",
+    "Esok pagi matahari datang\nSawah hijau bersinar terang\nTerima kasih, hujan sore\nKau sirami bumi kami yang gersang"
+   ],
+   "poem": true
+  },
+  "T5": {
+   "id": "T5",
+   "title": "Topi Ajaib Kakek",
+   "intro": "Bacalah teks berikut untuk menjawab soal nomor 14 sampai 16.",
+   "paras": [
+    "Aku dulu takut pada kucing. Kucing selalu kuanggap galak. Suatu hari aku membersihkan gudang Kakek. Di sana aku menemukan topi jerami tua. Topi itu berdebu dan sedikit sobek. Ada pita merah di pinggirnya.",
+    "Aku mencoba memakai topi itu. Tiba-tiba aku mendengar suara kecil. \"Tolong aku,\" kata suara itu. Ternyata yang berbicara seekor kucing belang! Aku kaget sekali. Topi ini membuatku mengerti bahasa hewan.",
+    "Kucing itu bernama Belang. Anaknya hilang sejak pagi. Belang sangat sedih. Rasa takutku perlahan hilang. Aku ingin membantunya.",
+    "Kami mencari bersama di sekitar rumah. Kami memeriksa kolong meja dan kebun. Akhirnya terdengar suara mengeong lemah. Anak kucing itu terjebak di dalam pot besar. Aku mengangkatnya dengan hati- hati.",
+    "Belang menjilati anaknya dengan gembira. \"Terima kasih, Dimas. Kamu baik sekali,\" katanya. Aku tersenyum lebar. Belang mengajak anaknya pulang ke kandang.",
+    "Sejak hari itu aku tidak takut lagi pada kucing. Setiap sore aku memberi Belang makanan. Topi Kakek kusimpan baik-baik. Aku sadar, kita perlu mengenal sebelum menilai."
+   ],
+   "poem": false
+  },
+  "T6": {
+   "id": "T6",
+   "title": "Pengumuman Lomba Kebersihan Kelas",
+   "intro": "Bacalah teks berikut untuk menjawab soal nomor 17 sampai 19.",
+   "paras": [
+    "PENGUMUMAN",
+    "Dalam rangka Hari Lingkungan Sekolah, SD Tunas Bangsa mengadakan Lomba Kebersihan Kelas. Lomba ini diikuti semua kelas, dari kelas satu sampai kelas enam. Setiap kelas dipimpin oleh ketua kelas. Wali kelas akan mendampingi.",
+    "Penilaian dilakukan pada hari Kamis, 18 Desember 2026. Tim penilai akan datang tanpa pemberitahuan. Waktunya antara pukul 08.00 dan 11.00.",
+    "Ada empat hal yang dinilai. Pertama, lantai dan meja harus bersih. Kedua, sampah dibuang ke tempat sampah terpilah. Ketiga, ada tanaman hias yang terawat. Keempat, kelas memiliki jadwal piket yang ditempel.",
+    "Peserta tidak boleh membeli hiasan mahal. Hiasan sebaiknya dibuat dari barang bekas. Kelas juga tidak boleh menyewa petugas kebersihan.",
+    "Juara pertama mendapat piala dan satu set buku cerita. Juara kedua dan ketiga mendapat buku cerita. Pemenang diumumkan saat upacara hari Senin berikutnya. Semua kelas akan mendapat piagam. Piagam itu boleh dipasang di dinding kelas.",
+    "Mari jadikan kelas kita bersih, sehat, dan nyaman!",
+    "Kepala SD Tunas Bangsa Ibu Wulan Sari"
+   ],
+   "poem": false
+  },
+  "T7": {
+   "id": "T7",
+   "title": "Ayo Minum Air Putih",
+   "intro": "Bacalah teks berikut untuk menjawab soal nomor 20 sampai 22.",
+   "paras": [
+    "Tubuh kita banyak mengandung air. Air membantu tubuh bekerja dengan baik. Karena itu, kita perlu minum air putih setiap hari. Air menjaga suhu tubuh tetap normal. Air juga membantu mencerna makanan.",
+    "Air keluar dari tubuh setiap hari. Air keluar saat kita berkeringat. Air juga keluar saat kita buang air kecil. Air yang hilang itu harus diganti.",
+    "Anak usia sekolah dasar perlu minum cukup banyak air. Jumlahnya kira-kira enam sampai delapan gelas sehari. Kebutuhan itu bertambah saat cuaca panas. Kebutuhan juga bertambah setelah berolahraga.",
+    "Tubuh yang kekurangan air mudah lelah. Kepala bisa terasa pusing. Bibir menjadi kering. Kita juga sulit berkonsentrasi saat belajar.",
+    "Air putih adalah minuman terbaik. Air putih tidak mengandung gula. Minuman manis sebaiknya tidak terlalu sering diminum. Gula yang berlebihan dapat merusak gigi.",
+    "Ada cara mudah agar kita cukup minum. Bawalah botol minum ke sekolah. Minumlah sedikit demi sedikit. Jangan menunggu haus. Menurut saya, botol minum yang lucu membuat anak lebih rajin minum."
+   ],
+   "poem": false
+  },
+  "T8": {
+   "id": "T8",
+   "title": "Hari Pertama di Sekolah Baru",
+   "intro": "Bacalah teks berikut untuk menjawab soal nomor 23 sampai 25.",
+   "paras": [
+    "Ayahku pindah tugas ke Desa Karang Asri. Aku pun pindah ke SD Karang Asri. Hari pertama sekolah membuatku gugup. Aku tidak mengenal siapa pun. Seragamku pun berbeda warna. Aku belum sempat membeli seragam baru.",
+    "Bu Guru memperkenalkanku di depan kelas. Kakiku gemetar. Suaraku hampir tidak terdengar. Beberapa teman tertawa kecil. Wajahku terasa panas.",
+    "Saat istirahat, aku duduk sendirian di bangku taman. Aku membuka bekal nasi goreng. Tiba-tiba seorang anak menghampiriku. Namanya Bimo. \"Boleh aku duduk di sini?\" tanyanya ramah.",
+    "Bimo bercerita tentang sekolah ini. Ia menunjukkan perpustakaan dan lapangan. Ia juga mengajakku bergabung dengan klub menggambar. Ternyata kami sama-sama suka menggambar hewan.",
+    "Sepulang sekolah, Bimo mengenalkanku kepada teman-temannya. Mereka ternyata baik. Tawa mereka tadi pagi bukan ejekan. Mereka hanya ikut senang melihat teman baru.",
+    "Malam itu aku bercerita kepada Ibu. Rasa gugupku sudah hilang. Aku tidak sabar menunggu hari esok. Aku ingin menggambar bersama Bimo lagi. Sebelum tidur, aku menyiapkan pensil warna. Seragam baruku juga sudah dibelikan Ayah."
+   ],
+   "poem": false
+  }
+ }
+}
