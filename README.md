@@ -1,87 +1,195 @@
-# QUESTORA ONLINE — Play Smart. Race Further.
-**Rilis Online Statis & QUESTORA LOCAL BATTLE (Local 2 Player VS) — Kelas 6 SD**
+# 🎮 QUESTORA
+### Play Smart. Race Further.
 
-Platform game edukasi bergaya pixel-art untuk latihan **Matematika (30 soal)** dan **Bahasa Indonesia (25 soal)** siswa kelas 6 SD. Dirancang agar berjalan **100% sebagai website statis gratis** (GitHub Pages / Cloudflare Pages) tanpa memerlukan server Node.js aktif, kartu kredit, maupun login akun.
+**QUESTORA** adalah platform game edukasi berbasis web dengan konsep petualangan pixel-art yang menggabungkan pembelajaran dan permainan interaktif. Dirancang untuk membantu siswa kelas 6 SD berlatih Matematika dan Bahasa Indonesia melalui pengalaman bermain yang kompetitif, menyenangkan, dan mudah diakses.
 
-Dikembangkan untuk kegiatan *Pendampingan Pembelajaran TKA Berbasis Gim Edukasi untuk Meningkatkan Pemahaman Siswa Kelas VI SD Negeri 3 Susukan* (Universitas Kuningan, Fakultas Ilmu Komputer, Program Studi Teknik Informatika; Dosen Pengampu: Dr. Ida Hamidah, M.Pd.).
+QUESTORA dapat dimainkan langsung melalui browser tanpa perlu menginstal aplikasi.
 
----
-
-## Fitur Utama Rilis Online Ini
-
-1. **Enam Mode Permainan Lengkap (100% Berfungsi di Browser)**
-   - **01. Racing Battle** — Balapan 2D pixel-art (mendukung **Solo vs Robot** & **Split-Screen Local 2 Player VS**).
-   - **02. Quiz Battle** — Duel 5 ronde melawan Robot atau Teman 1 layar; kecepatan menjawab menentukan besar serangan.
-   - **03. Puzzle Challenge** — Menyusun puzzle gambar 3×3; jawaban soal membuka langkah geser (Solo & VS 2 Pemain).
-   - **04. Treasure Hunt** — Eksplorasi hutan 2D dengan D-Pad/keyboard, membuka batu penjaga dengan soal, mencari 3 kunci & peti harta (Solo & VS 2 Pemain).
-   - **05. Survival Battle** — Arena bertahan hidup melawan eliminasi soal (Solo + 5 Bot, atau 2 Pemain + 4 Bot).
-   - **06. Tower Defense** — Menjawab soal menjadi energi untuk membangun menara penahan gelombang monster (Solo & VS 2 Pemain).
-
-2. **QUESTORA LOCAL BATTLE (2 Siswa pada 1 Perangkat)**
-   - Halaman **CHOOSE BATTLE MODE**: pilih **Solo Adventure** atau **Local 2 Player VS**.
-   - Pengaturan nama & avatar Player 1 dan Player 2, dilengkapi tombol **Lewati Nama & Langsung Mulai** (`PLAYER 1` vs `PLAYER 2`).
-   - **Racing Battle VS 2 Pemain**:
-     - Dua jalur balapan simultan (Player 1 di sisi kiri, Player 2 di sisi kanan).
-     - Dua panel soal independen dari bank 55 soal terverifikasi.
-     - State, skor, boost, turbo, dan jarak balapan terpisah penuh (tidak pernah tercampur).
-     - Gerakan kendaraan **100% terhubung dengan jawaban** (kendaraan tidak jalan sendiri tanpa menjawab).
-     - Layar **RACE RESULTS** bergaya pixel-art dengan statistik lengkap kedua pemain, tombol **Rematch**, **Ganti Pemain**, dan **Kembali ke Menu**.
-
-3. **55 Soal Latihan Terverifikasi & Pembahasan Lengkap**
-   - **30 Soal Matematika** + **25 Soal Bahasa Indonesia** (8 teks bacaan).
-   - Mendukung soal Pilihan Ganda, Pilihan Ganda Kompleks (pilih > 1), dan Tabel Benar/Salah.
-   - Seluruh gambar bangun datar, diagram, tabel, dan tangkapan soal asli tersedia secara lokal dengan path relatif.
-
-4. **Responsif untuk HP Android, Tablet, dan Laptop**
-   - Teruji pada resolusi `360×800`, `375×812`, `390×844`, `768×1024`, dan `1366×768`.
-   - Pada layar HP portrait sempit, Racing Battle VS otomatis menata dua area pemain secara bertumpuk agar teks soal tetap besar dan nyaman dibaca, disertai tombol pengubah mode tampilan & dukungan mode landscape dua kolom.
-
-5. **Arsitektur Static-First + Arsip Backend Utuh**
-   - Berjalan langsung di **GitHub Pages** atau **Cloudflare Pages**.
-   - Progres XP, koin, lencana, dan riwayat pertandingan 2 pemain disimpan secara lokal di perangkat melalui `localStorage` (dengan pengaman error storage).
-   - Implementasi server Wi-Fi kelas lama (`backend-archive/server.js`) tetap dipertahankan sebagai arsip terpisah bila sewaktu-waktu dibutuhkan di jaringan LAN lokal.
+<p align="center">
+  <strong>🧩 Learn · 🎯 Play · 🏆 Compete</strong>
+</p>
 
 ---
 
-## Struktur Folder `QUESTORA-ONLINE/`
+## 🌟 Tentang QUESTORA
 
-```text
-QUESTORA-ONLINE/
-├── index.html                     # Entrypoint utama aplikasi web statis
-├── .nojekyll                      # Konfigurasi GitHub Pages (menonaktifkan pemrosesan Jekyll)
-├── _headers                       # Konfigurasi caching & security header Cloudflare Pages
-├── wrangler.jsonc                 # Konfigurasi deployment statis Cloudflare Pages/Workers Assets
-├── .github/workflows/deploy.yml   # GitHub Actions otomatis untuk GitHub Pages
-├── css/styles.css                 # Sistem desain pixel-art & layout responsif Split-Screen VS
-├── js/
-│   ├── main.js                    # Router SPA, Beranda, Dunia, Profil & Riwayat Battle
-│   ├── play.js                    # CHOOSE BATTLE MODE, Setup 2 Pemain, Game Shell & RACE RESULTS
-│   ├── store.js                   # PlayerState terpisah & penyimpanan localStorage aman
-│   ├── api.js                     # Evaluasi jawaban lokal mandiri + kompatibilitas opsional server
-│   ├── answers_data.js            # Kunci jawaban & pembahasan 55 soal terverifikasi
-│   ├── pool.js                    # Pengacak soal independen per pemain tanpa duplikasi
-│   ├── qui.js                     # Renderer soal (PG, PG Kompleks, Matriks Benar/Salah)
-│   ├── audio.js                   # Efek suara 8-bit WebAudio dengan fallback autoplay aman
-│   └── games/
-│       ├── race_vs.js             # Racing Battle — Mode VS 2 Pemain (2 jalur & 2 area soal)
-│       ├── race.js                # Racing Battle — Mode Solo vs Robot
-│       ├── quiz.js                # Quiz Battle (Solo vs Robot & Local 2P VS)
-│       ├── puzzle.js              # Puzzle Challenge (Solo & Local 2P VS)
-│       ├── treasure.js            # Treasure Hunt (Solo & Local 2P VS)
-│       ├── survival.js            # Survival Battle (Solo & Local 2P VS)
-│       └── defense.js             # Tower Defense (Solo & Local 2P VS)
-├── data/questions.public.json     # Bank 55 soal & 8 teks bacaan
-├── assets/                        # Seluruh aset lokal (logo, Qori, sprite, bg, font, gambar soal)
-├── backend-archive/               # Arsip server Node.js/Socket.IO Wi-Fi kelas lama (tidak dihapus)
-├── ONLINE_DEPLOYMENT_GUIDE.md     # Panduan cepat 3 menit rilis ke GitHub Pages / Cloudflare Pages
-├── GAME_TEST_REPORT.md            # Laporan hasil pengujian otomatis 6 game, 55 soal & 5 resolusi
-└── KNOWN_LIMITATIONS.md           # Catatan batasan teknis secara jujur dan transparan
+Belajar tidak harus selalu dilakukan melalui buku dan latihan soal konvensional. QUESTORA menghadirkan pendekatan pembelajaran berbasis permainan (*Game-Based Learning*) dengan enam mode permainan yang mengintegrasikan tantangan, pemecahan masalah, strategi, dan evaluasi pengetahuan.
+
+Pemain dapat menjelajahi dunia permainan, menyelesaikan tantangan, mengumpulkan skor, serta berkompetisi bersama teman menggunakan satu perangkat.
+
+## 🕹️ Enam Mode Permainan
+
+| Mode | Deskripsi |
+|---|---|
+| 🏎️ Racing Battle | Balapan edukatif dengan tantangan soal untuk mendapatkan boost dan mencapai garis finis. |
+| ⚔️ Quiz Battle | Duel pengetahuan dengan sistem ronde, skor, dan pertarungan melawan bot atau pemain lain secara bergiliran. |
+| 🧩 Puzzle Challenge | Menyelesaikan puzzle melalui tantangan soal dan kemampuan berpikir logis. |
+| 🗺️ Treasure Hunt | Menjelajahi lingkungan permainan, menemukan kunci, dan menyelesaikan tantangan untuk memperoleh harta karun. |
+| 🛡️ Survival Battle | Bertahan di arena melalui tantangan edukatif dan strategi permainan. |
+| 🏰 Tower Defense | Mengumpulkan energi dari jawaban soal dan membangun pertahanan untuk menghadapi gelombang musuh. |
+
+## ⚔️ Local 2 Player VS
+
+QUESTORA menyediakan fitur **Local 2 Player**, yaitu pengalaman bermain dua siswa menggunakan satu perangkat tanpa memerlukan koneksi multiplayer online.
+
+### Racing Battle VS
+
+Fitur unggulan ini memungkinkan dua pemain berkompetisi secara bersamaan:
+
+- Player 1 berada di sisi kiri.
+- Player 2 berada di sisi kanan.
+- Setiap pemain memiliki area soal tersendiri.
+- Soal dan pilihan jawaban berjalan secara independen.
+- Skor, boost, dan progres balapan dihitung secara terpisah.
+- Jawaban benar memberikan keuntungan dalam balapan.
+- Hasil pertandingan menampilkan statistik dan pemenang.
+
+Mode VS pada permainan lainnya menggunakan mekanisme bergiliran (*turn-based*) sesuai karakteristik gameplay masing-masing.
+
+## 📚 Materi Pembelajaran
+
+QUESTORA menyediakan **55 soal latihan terverifikasi** yang terdiri dari:
+
+| Mata Pelajaran | Jumlah |
+|---|---:|
+| Matematika | 30 soal |
+| Bahasa Indonesia | 25 soal |
+| **Total** | **55 soal** |
+
+Jenis soal yang didukung meliputi:
+- Pilihan ganda.
+- Pilihan ganda kompleks.
+- Tabel benar atau salah.
+- Soal berbasis bacaan.
+- Soal dengan ilustrasi, diagram, dan gambar.
+
+Konten pembelajaran disusun berdasarkan sumber materi yang tersedia untuk kegiatan pembelajaran kelas 6 SD.
+
+## 🎨 Desain dan Pengalaman Pengguna
+
+QUESTORA menggunakan pendekatan visual pixel-art dengan dunia permainan yang dirancang untuk menghadirkan suasana petualangan retro.
+
+Fitur desain:
+- Karakter dan maskot pixel-art.
+- Lingkungan permainan interaktif.
+- Animasi dan efek suara 8-bit.
+- Antarmuka responsif.
+- Kontrol keyboard dan touchscreen.
+- Tampilan yang disesuaikan untuk HP, tablet, dan laptop.
+
+## 🛠️ Teknologi
+
+| Teknologi | Penggunaan |
+|---|---|
+| HTML5 | Struktur aplikasi |
+| CSS3 | Desain dan layout responsif |
+| JavaScript | Logika aplikasi dan permainan |
+| JSON | Penyimpanan bank soal |
+| LocalStorage | Penyimpanan progres dan riwayat lokal |
+| Web Audio API | Efek suara permainan |
+| Node.js & Express | Backend versi LAN |
+| Socket.IO | Infrastruktur komunikasi real-time pada backend LAN |
+| GitHub Pages | Hosting versi statis |
+
+## 🚀 Menjalankan QUESTORA
+
+### 1. Online
+
+Buka website QUESTORA melalui URL deployment GitHub Pages:
+
+`https://dzky27.github.io/questora-online/`
+
+*URL tersebut merupakan alamat target dan harus sudah berhasil di-deploy agar dapat diakses.*
+
+### 2. Menjalankan secara lokal
+
+Clone repository:
+
+```bash
+git clone https://github.com/Dzky27/questora-online.git
 ```
 
+Masuk ke direktori proyek:
+
+```bash
+cd questora-online
+```
+
+Jalankan menggunakan server lokal statis, misalnya:
+
+```bash
+npx serve .
+```
+
+Kemudian buka alamat lokal yang ditampilkan oleh terminal.
+
+Tidak perlu menjalankan backend Node.js untuk memainkan versi static.
+
+### 3. Deployment gratis
+
+QUESTORA versi static disiapkan untuk hosting gratis melalui:
+
+- [GitHub Pages](https://pages.github.com/)
+- [Cloudflare Pages](https://pages.cloudflare.com/)
+
+Keduanya dapat digunakan untuk menyajikan aplikasi statis tanpa menjalankan server permainan secara terus-menerus.
+
+## 💾 Penyimpanan Data
+
+Pada versi static:
+- Progres permainan disimpan di browser melalui LocalStorage.
+- Riwayat pertandingan dua pemain tersimpan pada perangkat yang digunakan.
+- Data tidak otomatis dikirim ke perangkat guru atau database terpusat.
+- Menghapus data browser dapat menghapus progres dan riwayat lokal.
+
+Versi backend LAN tetap disimpan secara terpisah untuk pengembangan fitur kelas dan sinkronisasi antarperangkat.
+
+## 📱 Kompatibilitas
+
+QUESTORA dirancang untuk berbagai ukuran layar:
+
+- Smartphone Android.
+- Tablet.
+- Laptop.
+- Desktop.
+
+Pengalaman Racing Battle VS dapat menyesuaikan tata letak berdasarkan ukuran layar, termasuk tampilan dua kolom dan bertumpuk.
+
+## ⚠️ Batasan Versi
+
+Beberapa fitur yang perlu diperhatikan:
+
+1. Multiplayer online antarperangkat belum menjadi bagian dari rilis static.
+2. Racing Battle Local VS dimainkan oleh dua siswa pada satu perangkat.
+3. Mode VS lainnya menggunakan mekanisme bergiliran.
+4. Hasil permainan tersimpan secara lokal dan belum tersinkronisasi ke dashboard guru.
+5. Penilaian pada versi static dilakukan di browser, sehingga tidak ditujukan sebagai sistem ujian berintegritas tinggi.
+6. Bank soal saat ini mencakup Matematika dan Bahasa Indonesia, belum termasuk IPAS.
+
+## 🗺️ Pengembangan Selanjutnya
+
+Pengembangan QUESTORA dapat dilanjutkan melalui:
+- Multiplayer online antarperangkat.
+- Room kelas berbasis kode.
+- Dashboard guru terpusat.
+- Rekap hasil dan ekspor data siswa.
+- Pretest dan posttest.
+- Analisis perkembangan belajar.
+- Penambahan materi dan bank soal.
+- Sistem personalisasi tingkat kesulitan.
+
+## 👨‍💻 Project Information
+
+**Project:** QUESTORA — Educational Game Platform  
+**Category:** Educational Game / Game-Based Learning  
+**Target Audience:** Siswa kelas 6 Sekolah Dasar  
+**Platform:** Web Browser  
+**Deployment:** Static Web Hosting
+
 ---
 
-## Cara Cepat Deploy Online Gratis (Untuk Kegiatan Besok)
-
-Baca panduan langkah-demi-langkah di **[ONLINE_DEPLOYMENT_GUIDE.md](ONLINE_DEPLOYMENT_GUIDE.md)**:
-- **Opsi A (Tercepat — 1 Menit Tanpa Git):** Buka Cloudflare Pages → *Upload assets* → tarik file `QUESTORA-ONLINE-READY.zip` atau folder `QUESTORA-ONLINE` → langsung dapat link publik `https://questora-....pages.dev`!
-- **Opsi B (Target Utama — GitHub Pages):** Upload isi folder `QUESTORA-ONLINE` ke repository GitHub publik → aktifkan *Settings → Pages → GitHub Actions* (atau *Deploy from branch*) → langsung online di `https://<username>.github.io/<repo>/`!
+<p align="center">
+  <strong>QUESTORA</strong><br>
+  <em>Play Smart. Race Further.</em><br><br>
+  Made for learning through play. 🎮
+</p>
