@@ -219,10 +219,10 @@ input.code-in{font-family:var(--f-title);font-size:26px;letter-spacing:.35em;tex
 .battle-banner{margin-bottom:14px}
 .battle-choose-title{font-size:18px;color:var(--yellow);margin:6px 0 2px}
 .battle-cards{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:12px}
-.battle-mode-card{display:flex;gap:14px;align-items:center;text-align:left;background:var(--cream);color:var(--navy);border:0;padding:14px 16px;cursor:pointer;font-family:var(--f-read);box-shadow:0 -4px 0 0 #000,0 4px 0 0 #000,-4px 0 0 0 #000,4px 0 0 0 #000;transition:transform .08s}
+.battle-mode-card{display:flex;gap:14px;align-items:center;text-align:left;background:var(--cream);color:var(--navy);border:0;padding:14px 16px;cursor:pointer;font-family:var(--f-read);text-shadow:none;box-shadow:0 -4px 0 0 #000,0 4px 0 0 #000,-4px 0 0 0 #000,4px 0 0 0 #000;transition:transform .08s}
 .battle-mode-card:hover{filter:brightness(1.04)}
 .battle-mode-card.on{background:var(--yellow);box-shadow:0 -4px 0 0 #000,0 4px 0 0 #000,-4px 0 0 0 #000,4px 0 0 0 #000,0 0 0 6px var(--green)}
-.battle-mode-card.vs.on{box-shadow:0 -4px 0 0 #000,0 4px 0 0 #000,-4px 0 0 0 #000,4px 0 0 0 #000,0 0 0 6px var(--orange)}
+.battle-mode-card.is-vs.on{box-shadow:0 -4px 0 0 #000,0 4px 0 0 #000,-4px 0 0 0 #000,4px 0 0 0 #000,0 0 0 6px var(--orange)}
 .battle-mode-card>img{width:64px;height:64px;object-fit:contain;flex:none}
 .battle-mode-card b{display:block;font-size:21px;text-transform:uppercase;margin:2px 0}
 .battle-mode-card small{display:block;font-size:14px;line-height:1.35}

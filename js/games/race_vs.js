@@ -4,15 +4,19 @@ import { sfx } from '../audio.js';
 import { load, avatarSrc } from '../sprites.js';
 import { recordPlayerAnswer } from '../store.js';
 
-const TRACK = 1000;      // 1000 meters finish line
+const TRACK = 1500;        // 1500 meters finish line (matches Solo race feel!)
 const MATCH_SECONDS = 180; // 3 minutes match timer
-const W = 480, H = 176, PX = 8;
+const BASE_CRUISE = 5.2;   // 5.2 m/s steady driving speed (~936m max in 180s -> impossible to reach 1500m finish without answering!)
+const W = 480, H = 182, PX = 14; // High pixel-per-meter factor so road, kerbs, trees, and hills visibly speed past!
 
 /**
  * QUESTORA LOCAL BATTLE — Racing Battle 2-Player VS (Split-Screen / Dual-Lane)
  * - Player 1 on Left, Player 2 on Right (stacks comfortably on narrow portrait phones, or landscape toggle)
- * - Strictly tied to answers: 0 idle movement before answering; correct answer = distance boost + speed surge!
- * - Wrong answer = light stumble penalty, 0 boost.
+ * - Live Arcade Racing Feel: after GO!, both karts & roads genuinely cruise smoothly with animated wheels,
+ *   parallax hills/trees, scrolling asphalt & kerbs (just like Solo Racing Battle!), while base speed alone
+ *   cannot reach the 1500m finish within 3 minutes — answering questions correctly unleashes multi-second
+ *   BOOST surges & SUPER TURBO flames that propel the kart ahead to victory!
+ * - Wrong answer = engine stumble, smoke, speed drop to crawl, and 0 boost.
  * - Independent questions, independent scores, independent boost & turbo, simultaneous racing!
  */
 export async function start(ctx) {
@@ -42,6 +46,7 @@ export async function start(ctx) {
     const distEl = h('b', { class: 'p-dist', 'data-player': pNum }, '0 m');
     const comboEl = h('b', { class: 'p-combo', 'data-player': pNum }, 'x0');
     const progFill = h('i', { style: { width: '0%' } });
+    const speedFill = h('i', { style: { width: '0%' } });
     const turboFill = h('i', { style: { width: '0%' } });
     const qTimerEl = h('span', { class: 'timer small-timer' }, '--');
 
@@ -53,7 +58,6 @@ export async function start(ctx) {
       onclick: () => activateTurbo(lane),
     }, pNum === 1 ? '⚡ TURBO (W)' : '⚡ TURBO (↑)');
 
-    // Dedicated touch steering/selection bar per player so touch & keyboard both work cleanly
     const prevOptBtn = h('button', {
       type: 'button',
       class: 'px-btn small ghost ctrl-btn',
@@ -64,11 +68,7 @@ export async function start(ctx) {
       type: 'button',
       class: 'px-btn small yellow ctrl-btn',
       'aria-label': `${pState.playerName} pilih atau lanjut`,
-      onclick: () => {
-        if (!lane.ctl) return;
-        if (lane.ctl.question?.type === 'single' || lane.ctl.answered) lane.ctl.activateFocus();
-        else lane.ctl.activateFocus();
-      },
+      onclick: () => { lane.ctl?.activateFocus(); },
     }, pNum === 1 ? 'PILIH (S)' : 'PILIH (↓)');
     const nextOptBtn = h('button', {
       type: 'button',
@@ -94,10 +94,13 @@ export async function start(ctx) {
       canvasWrap,
       h('div', { class: 'vs-bars-row' },
         h('div', { class: 'vs-bar-item' },
-          h('span', { class: 'hud-f' }, ' Garis Finis'),
+          h('span', { class: 'hud-f' }, 'Progres Finis'),
           h('div', { class: `bar ${pNum === 1 ? 'blue' : 'red'}` }, progFill)),
         h('div', { class: 'vs-bar-item' },
-          h('span', { class: 'hud-f' }, 'Boost'),
+          h('span', { class: 'hud-f' }, 'Kecepatan'),
+          h('div', { class: 'bar green' }, speedFill)),
+        h('div', { class: 'vs-bar-item' },
+          h('span', { class: 'hud-f' }, 'Turbo'),
           h('div', { class: 'bar orange' }, turboFill)),
         turboBtn,
         qTimerEl),
@@ -118,16 +121,21 @@ export async function start(ctx) {
       distEl,
       comboEl,
       progFill,
+      speedFill,
       turboFill,
       turboBtn,
       qTimerEl,
       ctl: null,
-      // Strict answer-driven physics: vehicle ONLY advances from boostImpulse granted by correct answers & earned turbo!
-      d: 0,           // actual race progress in meters (0..TRACK)
-      v: 0,           // current velocity derived strictly from answer impulses
-      impulse: 0,     // remaining distance meters to smoothly animate from earned boosts
-      stumble: 0,     // penalty shake timer on wrong answer
-      turboActive: 0, // visual turbo flame timer
+      // Smooth arcade physics matching Solo race.js, plus answer-earned boostPool!
+      d: 0,           // total race distance in meters (0..TRACK)
+      bonusDist: 0,   // net distance gained purely from answers (for strict isolation testing & telemetry)
+      v: 0,           // physical base+boost velocity (m/s)
+      displaySpeed: 0,// combined effective speed for HUD meter & wheel rotation
+      boostVel: 0,    // decaying velocity boost from correct answers
+      boostPool: 0,   // guaranteed bonus meters smoothly delivered over ~2.5s on correct answer
+      wheelPhase: 0,  // continuous wheel rotation accumulator driven by actual velocity
+      stumble: 0,     // engine stall / smoke timer on wrong answer
+      turboActive: 0, // active SUPER TURBO duration (seconds)
     };
     return lane;
   }
@@ -135,7 +143,6 @@ export async function start(ctx) {
   const L1 = makeLane(p1State, 1);
   const L2 = makeLane(p2State, 2);
 
-  // Shared simultaneous top bar (always visible on mobile & desktop: both player names, scores, progress markers, match timer, layout toggle)
   const timerChip = h('span', { class: 'timer vs-match-timer', id: 'vsMatchTimer' }, fmtTime(timeLeft));
   const sharedP1Marker = h('div', { class: 'shared-marker p1', style: { left: '0%' } }, h('span', {}, p1State.playerName.slice(0, 8)));
   const sharedP2Marker = h('div', { class: 'shared-marker p2', style: { left: '0%' } }, h('span', {}, p2State.playerName.slice(0, 8)));
@@ -179,7 +186,7 @@ export async function start(ctx) {
   root.append(arenaWrap);
 
   function pop(lane, txt, color = '#FFD23F') {
-    const f = h('div', { class: 'floaty', style: { left: '36%', top: '26%', color } }, txt);
+    const f = h('div', { class: 'floaty', style: { left: '34%', top: '24%', color } }, txt);
     lane.canvasWrap.append(f);
     setTimeout(() => f.remove(), 950);
   }
@@ -192,28 +199,29 @@ export async function start(ctx) {
     lane.comboEl.textContent = `x${S.combo}`;
     const pct = clamp((lane.d / TRACK) * 100, 0, 100);
     lane.progFill.style.width = pct.toFixed(1) + '%';
+    lane.speedFill.style.width = running ? clamp((lane.displaySpeed / 56) * 100, 8, 100).toFixed(0) + '%' : '0%';
     lane.turboFill.style.width = Math.round(clamp(S.turboCharge, 0, 1) * 100) + '%';
-    lane.turboBtn.disabled = !(running && !over && S.turboCharge >= 1);
+    lane.turboBtn.disabled = !(running && !over && S.turboCharge >= 1 && lane.turboActive <= 0);
 
     if (lane.pNum === 1) {
       sharedP1Score.textContent = fmtNum(S.score);
-      sharedP1Marker.style.left = clamp(pct, 0, 94).toFixed(1) + '%';
+      sharedP1Marker.style.left = clamp(pct, 0, 93).toFixed(1) + '%';
     } else {
       sharedP2Score.textContent = fmtNum(S.score);
-      sharedP2Marker.style.left = clamp(pct, 0, 94).toFixed(1) + '%';
+      sharedP2Marker.style.left = clamp(pct, 0, 93).toFixed(1) + '%';
     }
   }
 
   function activateTurbo(lane) {
     const S = lane.state;
-    if (!running || over || S.turboCharge < 1) return;
+    if (!running || over || S.turboCharge < 1 || lane.turboActive > 0) return;
     S.turboCharge = 0;
     S.score += 120;
-    // Turbo is earned strictly from 3 correct answers, giving an extra 220m boost!
-    lane.impulse += 220;
-    lane.turboActive = 2.2;
+    lane.turboActive = 3.0;
+    lane.boostVel += 22;
+    lane.boostPool += 180;
     sfx('turbo');
-    pop(lane, 'SUPER TURBO! +220m', '#FF8A3D');
+    pop(lane, 'SUPER TURBO!!', '#FF8A3D');
     updateLaneHUD(lane);
   }
 
@@ -257,57 +265,74 @@ export async function start(ctx) {
 
   function handleAnswer(lane, res, q) {
     const S = lane.state;
-    // Record strictly into this player's isolated PlayerState
     recordPlayerAnswer(S, res);
-    const tier = pool.tier(q); // 1 = single, 2 = multi, 3 = matrix
+    const tier = pool.tier(q);
 
     if (res.correct) {
       const comboBonus = Math.min(S.combo, 6) * 20;
       const tierBonus = (tier - 1) * 40;
       const pts = 100 + comboBonus + tierBonus;
-      const distGain = 155 + (tier - 1) * 35 + Math.min(S.combo, 5) * 15; // ~6-7 correct answers reach 1000m finish
+    const surgeMeters = 95 + (tier - 1) * 25 + Math.min(S.combo, 5) * 14;
 
       S.score += pts;
-      S.boost = distGain;
-      lane.impulse += distGain;
+      S.boost = surgeMeters;
+      lane.boostVel = Math.min(26, lane.boostVel + 15 + Math.min(S.combo, 5) * 2);
+      lane.boostPool += surgeMeters;
       lane.stumble = 0;
 
       S.turboCharge = clamp(S.turboCharge + 0.34, 0, 1);
       if (S.turboCharge >= 0.99) {
         S.turboCharge = 1;
-        pop(lane, `TURBO SIAP! +${distGain}m`, '#7BE495');
+        pop(lane, `TURBO SIAP! +${surgeMeters}m`, '#7BE495');
       } else {
-        pop(lane, S.combo >= 2 ? `COMBO x${S.combo}! +${distGain}m` : `BOOST! +${distGain}m`, '#7BE495');
+        pop(lane, S.combo >= 2 ? `COMBO x${S.combo}! BOOST!` : 'GAS POL! BOOST!', '#7BE495');
       }
     } else {
-      // Wrong answer: no forward boost, light penalty (stumble + slight setback if already moving + turbo drain)
+      // Wrong answer: engine stumble, smoke, speed drops to crawl (1.5 m/s), 0 boost!
       S.boost = 0;
       S.turboCharge = Math.max(0, S.turboCharge - 0.25);
-      lane.stumble = 1.2;
-      lane.impulse = Math.max(0, lane.impulse * 0.35);
-      // Light distance penalty (-20m, never below 0) so wrong guesses can't win by spamming
-      lane.d = Math.max(0, lane.d - 20);
-      pop(lane, res.timedOut ? 'WAKTU HABIS! -20m' : 'SALAH! -20m', '#FF5D5D');
+      lane.stumble = 1.6;
+      lane.boostVel = 0;
+      lane.boostPool = 0;
+      lane.v = Math.min(lane.v, 1.5);
+      lane.displaySpeed = lane.v;
+      pop(lane, res.timedOut ? 'WAKTU HABIS! MELAMBAT!' : 'TERSENDAT!', '#FF5D5D');
     }
     updateLaneHUD(lane);
   }
 
   function stepLane(lane, dt) {
-    if (lane.stumble > 0) lane.stumble = Math.max(0, lane.stumble - dt);
     if (lane.turboActive > 0) lane.turboActive = Math.max(0, lane.turboActive - dt);
 
-    // Strictly answer-connected movement: vehicle moves ONLY while consuming earned answer `impulse`
-    if (lane.impulse > 0.2) {
-      const rate = lane.turboActive > 0 ? 5.5 : 4.2;
-      const stepDist = Math.min(lane.impulse, Math.max(28 * dt, lane.impulse * rate * dt));
-      lane.d += stepDist;
-      lane.impulse -= stepDist;
-      lane.v = stepDist / Math.max(0.001, dt);
+    // Base cruising speed ensures the kart & asphalt road visibly drive smoothly after GO!,
+    // while boostVel + boostPool deliver dramatic multi-second surges on every right answer!
+    let targetV = BASE_CRUISE + lane.boostVel + (lane.turboActive > 0 ? 22 : 0);
+    if (lane.stumble > 0) {
+      lane.stumble = Math.max(0, lane.stumble - dt);
+      targetV = 1.4; // Crawl while stumbling on a wrong answer
+      lane.v += (targetV - lane.v) * Math.min(1, dt * 7);
     } else {
-      lane.d += lane.impulse;
-      lane.impulse = 0;
-      lane.v = 0;
+      lane.v += (targetV - lane.v) * Math.min(1, dt * 5.5);
     }
+    lane.boostVel = Math.max(0, lane.boostVel - 5.5 * dt);
+
+    // Smoothly feed earned answer boostPool meters into forward travel over ~2.2 seconds
+    let extraStep = 0;
+    if (lane.boostPool > 0.1) {
+      extraStep = Math.min(lane.boostPool, Math.max(24 * dt, lane.boostPool * 1.8 * dt));
+      lane.boostPool -= extraStep;
+      lane.bonusDist += extraStep;
+    }
+
+    const baseStep = lane.v * dt;
+    if (lane.v > BASE_CRUISE + 0.5) lane.bonusDist += (lane.v - BASE_CRUISE) * dt;
+    const totalStep = baseStep + extraStep;
+    lane.d += totalStep;
+
+    // Effective visual speed for speedometer & wheel animation speed (never overwrites physical lane.v!)
+    const effSpeed = totalStep / Math.max(0.001, dt);
+    lane.displaySpeed = effSpeed;
+    lane.wheelPhase += effSpeed * dt * 1.6;
 
     if (lane.d >= TRACK) {
       lane.d = TRACK;
@@ -325,7 +350,6 @@ export async function start(ctx) {
     stepLane(L1, dt);
     stepLane(L2, dt);
 
-    // Check finish conditions (simultaneous finish evaluated cleanly on same frame)
     if (L1.state.finished || L2.state.finished) {
       if (L1.state.finished && L2.state.finished) {
         const w = L1.state.score > L2.state.score ? 1 : L2.state.score > L1.state.score ? 2 : 'draw';
@@ -348,6 +372,7 @@ export async function start(ctx) {
   }
 
   function tileX(g, im, sc, off, y, hgt) {
+    if (!im.complete || !im.naturalWidth) return;
     const w = im.naturalWidth * sc;
     if (!w) return;
     let x = -((off % w) + w) % w;
@@ -358,40 +383,75 @@ export async function start(ctx) {
     const g = lane.g;
     g.clearRect(0, 0, W, H);
     const o = lane.d * PX;
-    const sc = 0.45;
+    const sc = 0.5;
 
-    if (sky.complete) g.drawImage(sky, 0, 0, 1280, 400, 0, 0, W, H);
-    tileX(g, far, sc, o * 0.1, 18);
-    tileX(g, near, sc, o * 0.25, 34);
-    tileX(g, trees, sc, o * 0.6, 52);
+    // Sky & multi-layer scrolling parallax hills and trees
+    if (sky.complete && sky.naturalWidth) g.drawImage(sky, 0, 0, 1280, 400, 0, 0, W, H);
+    else { g.fillStyle = '#5CC8FF'; g.fillRect(0, 0, W, H); }
+    tileX(g, far, sc, o * 0.14, 16);
+    tileX(g, near, sc, o * 0.32, 34);
+    tileX(g, trees, sc, o * 0.68, 52);
 
-    g.fillStyle = '#3DCB6C'; g.fillRect(0, 88, W, 8);
-    g.fillStyle = '#4A5278'; g.fillRect(0, 96, W, H - 96);
-    if (asph.complete) {
-      for (let y = 96; y < H; y += 36) {
+    // Roadside grass + scrolling distance markers every 100m so road travel is unmistakably clear!
+    g.fillStyle = '#3DCB6C';
+    g.fillRect(0, 88, W, 10);
+    const firstSignM = Math.max(100, Math.floor((lane.d - 15) / 100) * 100);
+    for (let m = firstSignM; m < TRACK; m += 100) {
+      const sx = 96 + (m - lane.d) * PX;
+      if (sx < -40 || sx > W + 40) continue;
+      g.fillStyle = '#16224F';
+      g.fillRect(sx + 14, 78, 4, 14);
+      g.fillStyle = '#FFF4D6';
+      g.fillRect(sx, 64, 34, 15);
+      g.strokeStyle = '#16224F';
+      g.lineWidth = 2;
+      g.strokeRect(sx, 64, 34, 15);
+      g.fillStyle = '#16224F';
+      g.font = '9px Silkscreen';
+      g.fillText(`${m}m`, sx + 3, 75);
+    }
+
+    // Asphalt road with high-contrast scrolling tarmac strips, red-white kerbs, and dashed center lane lines
+    g.fillStyle = '#4A5278';
+    g.fillRect(0, 98, W, H - 98);
+    if (asph.complete && asph.naturalWidth) {
+      for (let y = 98; y < H; y += 36) {
         for (let x = -((o % 36 + 36) % 36); x < W; x += 36) g.drawImage(asph, x, y, 36, 36);
       }
     }
-    if (kerb.complete) {
+    // High-visibility scrolling road texture bands so motion is crisp on every screen
+    g.fillStyle = 'rgba(22,34,79,0.16)';
+    for (let x = -((o % 48 + 48) % 48); x < W; x += 48) {
+      g.fillRect(x, 107, 18, H - 116);
+    }
+    if (kerb.complete && kerb.naturalWidth) {
       for (let x = -((o % 36 + 36) % 36); x < W; x += 36) {
-        g.drawImage(kerb, 0, 0, 16, 8, x, 93, 36, 9);
+        g.drawImage(kerb, 0, 0, 16, 8, x, 95, 36, 9);
         g.drawImage(kerb, 0, 0, 16, 8, x, H - 9, 36, 9);
       }
+    } else {
+      for (let x = -((o % 32 + 32) % 32), i = 0; x < W; x += 16, i++) {
+        g.fillStyle = i % 2 ? '#FF5D5D' : '#FFFFFF';
+        g.fillRect(x, 95, 16, 8);
+        g.fillRect(x, H - 8, 16, 8);
+      }
     }
-    g.fillStyle = '#fff';
-    for (let x = -((o % 64 + 64) % 64); x < W; x += 64) g.fillRect(x, 132, 32, 3);
 
-    // Start line when d near 0
-    const sx = 92 - lane.d * PX + 82;
-    if (sx > -20 && sx < W + 20) {
+    // Scrolling center lane dashes
+    g.fillStyle = '#FFFFFF';
+    for (let x = -((o % 56 + 56) % 56); x < W; x += 56) g.fillRect(x, 136, 28, 4);
+
+    // Start line when near 0m
+    const startX = 96 - lane.d * PX + 82;
+    if (startX > -20 && startX < W + 20) {
       g.fillStyle = '#FFD23F';
-      g.fillRect(sx, 98, 6, H - 107);
+      g.fillRect(startX, 104, 6, H - 113);
     }
 
-    // Checkered Finish line
-    const fx = 92 + (TRACK - lane.d) * PX + 76;
+    // Checkered Finish line at TRACK (1500m)
+    const fx = 96 + (TRACK - lane.d) * PX + 76;
     if (fx > -30 && fx < W + 30) {
-      for (let y = 98, i = 0; y < H - 10; y += 10, i++) {
+      for (let y = 104, i = 0; y < H - 10; y += 10, i++) {
         for (let k = 0; k < 2; k++) {
           g.fillStyle = (i + k) % 2 ? '#fff' : '#16224F';
           g.fillRect(fx + k * 10, y, 10, 10);
@@ -399,53 +459,66 @@ export async function start(ctx) {
       }
       g.fillStyle = '#FFD23F';
       g.font = '10px "Press Start 2P"';
-      g.fillText('FINISH', fx - 18, 86);
+      g.fillText('FINISH', fx - 18, 90);
     }
 
-    // Ghost / rival position indicator on top lane so each player also sees relative distance to opponent!
-    const rDiff = (rivalLane.d - lane.d) * PX;
-    const rx = 92 + rDiff;
-    const frMoving = lane.v > 2 ? (Math.floor(t * 12) % 2) : 0;
-    const rMoving = rivalLane.v > 2 ? (Math.floor(t * 12) % 2) : 0;
+    // Wheel frame animation tied directly to actual wheel travel (`wheelPhase`)
+    const frMoving = running && lane.displaySpeed > 0.5 ? (Math.floor(lane.wheelPhase) % 2) : 0;
+    const rMoving = running && rivalLane.displaySpeed > 0.5 ? (Math.floor(rivalLane.wheelPhase) % 2) : 0;
 
+    // Rival ghost kart in upper lane for live side-by-side spatial excitement
+    const rDiff = (rivalLane.d - lane.d) * PX;
+    const rx = 96 + rDiff;
     if (rx > -90 && rx < W + 20) {
       g.save();
-      g.globalAlpha = 0.55;
+      g.globalAlpha = 0.6;
       const rim = rivalLane.kartSprites[rMoving];
-      if (rim.complete) g.drawImage(rim, rx, 92, 76, 38);
+      if (rim.complete && rim.naturalWidth) g.drawImage(rim, rx, 96, 76, 38);
       g.restore();
     } else {
       const ahead = rivalLane.d > lane.d;
       const distGap = Math.abs(Math.round(rivalLane.d - lane.d));
       g.fillStyle = rivalLane.pNum === 1 ? '#2E9BE6' : '#C23B3B';
-      const bx = ahead ? W - 92 : 6;
-      g.fillRect(bx, 100, 86, 18);
+      const bx = ahead ? W - 96 : 6;
+      g.fillRect(bx, 106, 90, 18);
       g.fillStyle = '#fff';
       g.font = '10px Silkscreen';
-      g.fillText(`${ahead ? '+' : '-'}${distGap}m P${rivalLane.pNum}`, bx + 4, 113);
+      g.fillText(`${ahead ? '+' : '-'}${distGap}m P${rivalLane.pNum}`, bx + 4, 119);
     }
 
-    // Main player kart in foreground lane
-    const shakeY = lane.stumble > 0 ? Math.sin(t * 42) * 2.5 : 0;
-    const ky = 122 + shakeY;
-    const boosting = lane.impulse > 12 || lane.turboActive > 0;
+    // Dynamic forward surge offset when boosting + engine vibration
+    const boosting = lane.boostVel > 4 || lane.boostPool > 8 || lane.turboActive > 0;
+    const surgeX = clamp((lane.displaySpeed - BASE_CRUISE) * 0.9, -10, 40);
+    const kx = 92 + (running ? surgeX : 0);
+    const engineBob = running && lane.stumble <= 0 ? (Math.floor(lane.wheelPhase * 2) % 2) * -1 : 0;
+    const shakeY = lane.stumble > 0 ? Math.sin(t * 45) * 2.5 : engineBob;
+    const ky = 126 + shakeY;
+
+    // Speed lines & exhaust boost flame when accelerating from correct answers / Turbo!
     if (boosting) {
-      const fl = flame[Math.floor(t * 16) % 2];
-      if (fl.complete) g.drawImage(fl, 42, ky + 12, 54, lane.turboActive > 0 ? 30 : 22);
+      g.fillStyle = 'rgba(255,255,255,0.65)';
+      for (let i = 0; i < 4; i++) {
+        const lx = ((W - ((o * 1.6 + i * 117) % W)) % W);
+        g.fillRect(lx, 108 + i * 16, 26, 2);
+      }
+      const fl = flame[Math.floor(t * 18) % 2];
+      if (fl.complete && fl.naturalWidth) g.drawImage(fl, kx - 50, ky + 12, 54, lane.turboActive > 0 ? 30 : 22);
     }
-    const kim = lane.kartSprites[frMoving];
-    if (kim.complete) g.drawImage(kim, 92, ky, 96, 48);
 
-    // Name tag above kart
-    g.fillStyle = lane.pNum === 1 ? 'rgba(22,34,79,.88)' : 'rgba(140,28,28,.88)';
-    g.fillRect(96, ky - 15, 92, 15);
+    const kim = lane.kartSprites[frMoving];
+    if (kim.complete && kim.naturalWidth) g.drawImage(kim, kx, ky, 96, 48);
+
+    // Nameplate above kart
+    g.fillStyle = lane.pNum === 1 ? 'rgba(22,34,79,.9)' : 'rgba(140,28,28,.9)';
+    g.fillRect(kx + 4, ky - 15, 92, 15);
     g.fillStyle = '#FFD23F';
     g.font = '10px Silkscreen';
-    g.fillText(lane.state.playerName.slice(0, 10).toUpperCase(), 100, ky - 4);
+    g.fillText(lane.state.playerName.slice(0, 10).toUpperCase(), kx + 8, ky - 4);
 
+    // Stumble smoke puff on wrong answer
     if (lane.stumble > 0) {
-      g.fillStyle = 'rgba(200,200,200,.75)';
-      for (let i = 0; i < 4; i++) g.fillRect(78 - i * 11, ky + 20 - i * 3, 8, 8);
+      g.fillStyle = 'rgba(210,210,210,.8)';
+      for (let i = 0; i < 5; i++) g.fillRect(kx - 12 - i * 11, ky + 20 - i * 3, 9, 9);
     }
   }
 
@@ -515,16 +588,13 @@ export async function start(ctx) {
     }, 1500);
   }
 
-  // Independent simultaneous keyboard controls:
-  // Player 1 (Left): A/D navigate options, S/Space select/confirm, W turbo, 1-4 quick option pick
-  // Player 2 (Right): ArrowLeft/ArrowRight navigate options, ArrowDown/Enter select/confirm, ArrowUp turbo, 7-0/Numpad1-4 quick option pick
   function onKeyDown(e) {
     if (over || !running) return;
     if (e.target.closest?.('input,textarea')) return;
     const k = e.key;
     const kl = k.toLowerCase();
 
-    // Player 1 controls
+    // Player 1 controls (Left)
     if (kl === 'a') { e.preventDefault(); L1.ctl?.moveFocus(-1); }
     else if (kl === 'd') { e.preventDefault(); L1.ctl?.moveFocus(1); }
     else if (kl === 's' || e.code === 'Space') {
@@ -539,7 +609,7 @@ export async function start(ctx) {
       L1.ctl?.selectOptionIndex('1234'.indexOf(k));
     }
 
-    // Player 2 controls
+    // Player 2 controls (Right)
     else if (k === 'ArrowLeft') { e.preventDefault(); L2.ctl?.moveFocus(-1); }
     else if (k === 'ArrowRight') { e.preventDefault(); L2.ctl?.moveFocus(1); }
     else if (k === 'ArrowDown' || k === 'Enter') {
@@ -568,6 +638,8 @@ export async function start(ctx) {
       if (over) return;
     }
     overlay.hidden = true;
+    L1.v = BASE_CRUISE; L1.displaySpeed = BASE_CRUISE;
+    L2.v = BASE_CRUISE; L2.displaySpeed = BASE_CRUISE;
     running = true;
     askForLane(L1);
     askForLane(L2);
@@ -576,7 +648,7 @@ export async function start(ctx) {
   overlay.append(h('div', { class: 'px-card', style: { maxWidth: '580px' } },
     h('span', { class: 'tag', style: { background: 'var(--orange)', color: '#fff' } }, 'QUESTORA LOCAL BATTLE'),
     h('h2', { style: { marginTop: '6px' } }, `${p1State.playerName} VS ${p2State.playerName}`),
-    h('p', {}, 'Jawab soal di areamu sendiri! Setiap jawaban benar memacu kendaraanmu maju menuju garis finis 1.000m. Kendaraan hanya bergerak dari jawabanmu!'),
+    h('p', {}, 'Jawab soal di areamu sendiri! Mobil melaju menuju garis finis 1.500m — jawaban benar memberi BOOST kencang & mengisi TURBO, salah membuat mobilmu tersendat!'),
     h('div', { class: 'vs-ctrl-hint' },
       h('div', {}, h('b', {}, p1State.playerName + ' (Kiri): '), 'Sentuh layar kiri atau tombol A/D + S + W (Turbo)'),
       h('div', {}, h('b', {}, p2State.playerName + ' (Kanan): '), 'Sentuh layar kanan atau Panah ◀/▶ + ▼/Enter + ▲ (Turbo)')),
@@ -586,8 +658,7 @@ export async function start(ctx) {
   updateLaneHUD(L2);
   raf = requestAnimationFrame(loop);
 
-  // Expose light test hook on arenaWrap for deterministic E2E QA inspection (non-invasive)
-  arenaWrap.__vsRace = { L1, L2, forceTimeEnd: () => { timeLeft = 0.05; } };
+  arenaWrap.__vsRace = { L1, L2, BASE_CRUISE, forceTimeEnd: () => { timeLeft = 0.05; } };
 
   return {
     destroy() {

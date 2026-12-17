@@ -86,7 +86,7 @@ export function viewSetup(v, params) {
               h('small', {}, 'Petualangan individu melawan Robot/Monster untuk melatih soal, XP, koin & lencana.'))),
           h('button', {
             type: 'button',
-            class: 'battle-mode-card vs' + (battleMode === 'vs2p' ? ' on' : ''),
+            class: 'battle-mode-card is-vs' + (battleMode === 'vs2p' ? ' on' : ''),
             'data-battle-mode': 'vs2p',
             onclick: () => { battleMode = 'vs2p'; sfx('click'); paint(); },
           },
